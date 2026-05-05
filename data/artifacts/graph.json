@@ -1,0 +1,2974 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Government",
+      "id": "White House"
+    },
+    {
+      "type": "Product",
+      "id": "A.I. Models"
+    },
+    {
+      "type": "Organization",
+      "id": "The New York Times"
+    },
+    {
+      "type": "Topic",
+      "id": "artificial intelligence"
+    },
+    {
+      "type": "Company",
+      "id": "Meta"
+    },
+    {
+      "type": "Company",
+      "id": "Tesla"
+    },
+    {
+      "type": "Company",
+      "id": "Broadcom"
+    },
+    {
+      "type": "Other",
+      "id": "$1_TRILLION_CLUB"
+    },
+    {
+      "type": "Company",
+      "id": "IBM"
+    },
+    {
+      "type": "Other",
+      "id": "blueprint"
+    },
+    {
+      "type": "Organization",
+      "id": "enterprises"
+    },
+    {
+      "type": "Organization",
+      "id": "IRS"
+    },
+    {
+      "type": "Topic",
+      "id": "AI"
+    },
+    {
+      "type": "Topic",
+      "id": "workforce training"
+    },
+    {
+      "type": "Person",
+      "id": "Steven Soderbergh"
+    },
+    {
+      "type": "Other",
+      "id": "John Lennon Doc"
+    },
+    {
+      "type": "Organization",
+      "id": "Deadline"
+    },
+    {
+      "type": "Topic",
+      "id": "AI models"
+    },
+    {
+      "type": "Organization",
+      "id": "Reuters"
+    },
+    {
+      "type": "Organization",
+      "id": "New York Times"
+    },
+    {
+      "type": "Topic",
+      "id": "government reviews for AI models"
+    },
+    {
+      "type": "Government",
+      "id": "Colorado legislature"
+    },
+    {
+      "type": "Topic",
+      "id": "artificial intelligence bill"
+    },
+    {
+      "type": "Organization",
+      "id": "The Denver Post"
+    },
+    {
+      "type": "Person",
+      "id": "Trump"
+    },
+    {
+      "type": "Other",
+      "id": "AI Star Wars picture of Trump"
+    },
+    {
+      "type": "Company",
+      "id": "OpenAI"
+    },
+    {
+      "type": "Company",
+      "id": "Google"
+    },
+    {
+      "type": "Company",
+      "id": "Microsoft"
+    },
+    {
+      "type": "Topic",
+      "id": "AI Literacy"
+    },
+    {
+      "type": "Company",
+      "id": "Nvidia"
+    },
+    {
+      "type": "Company",
+      "id": "Micron"
+    },
+    {
+      "type": "Organization",
+      "id": "Yahoo Finance"
+    },
+    {
+      "type": "Government",
+      "id": "Colorado lawmakers"
+    },
+    {
+      "type": "Other",
+      "id": "2024 law"
+    },
+    {
+      "type": "Organization",
+      "id": "Colorado Politics"
+    },
+    {
+      "type": "Event",
+      "id": "Seniors Bridge to AI Artificial Intelligence"
+    },
+    {
+      "type": "Government",
+      "id": "Township of Scotch Plains"
+    },
+    {
+      "type": "Topic",
+      "id": "Artificial Intelligence"
+    },
+    {
+      "type": "Organization",
+      "id": "Department of Energy"
+    },
+    {
+      "type": "Event",
+      "id": "Colorado Chamber Office Hours"
+    },
+    {
+      "type": "Organization",
+      "id": "The Sum and Substance"
+    },
+    {
+      "type": "Organization",
+      "id": "El Paso Herald Post"
+    },
+    {
+      "type": "Topic",
+      "id": "Job Losses From Artificial Intelligence"
+    },
+    {
+      "type": "Event",
+      "id": "Hollywood Response"
+    },
+    {
+      "type": "Organization",
+      "id": "Stanford"
+    },
+    {
+      "type": "Company",
+      "id": "Amazon Web Services"
+    },
+    {
+      "type": "Product",
+      "id": "AgentCore Optimization"
+    },
+    {
+      "type": "Organization",
+      "id": "The Motley Fool"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T20:15:00+00:00"
+    },
+    {
+      "type": "Organization",
+      "id": "National Academies of Sciences, Engineering, and Medicine"
+    },
+    {
+      "type": "Other",
+      "id": "Navigating the Turbulent Future of AI and Work"
+    },
+    {
+      "type": "Organization",
+      "id": "Small Wars Journal"
+    },
+    {
+      "type": "Other",
+      "id": "The AI Battlespace: Artificial Intelligence, Civil Stability, and the Weaponization of Trust"
+    },
+    {
+      "type": "Organization",
+      "id": "The National Law Review"
+    },
+    {
+      "type": "Organization",
+      "id": "Michigan Tech"
+    },
+    {
+      "type": "Topic",
+      "id": "Artificial Intelligence degree"
+    },
+    {
+      "type": "Organization",
+      "id": "KevinMD.com"
+    },
+    {
+      "type": "Topic",
+      "id": "medical specialties"
+    },
+    {
+      "type": "Other",
+      "id": "Why artificial intelligence displacement threatens medical specialties"
+    },
+    {
+      "type": "Organization",
+      "id": "Army"
+    },
+    {
+      "type": "Event",
+      "id": "AI tabletop exercise"
+    },
+    {
+      "type": "Topic",
+      "id": "cyber defense"
+    },
+    {
+      "type": "Product",
+      "id": "SageMaker"
+    },
+    {
+      "type": "Product",
+      "id": "Amazon Quick"
+    },
+    {
+      "type": "Other",
+      "id": "dashboards from natural language prompts"
+    },
+    {
+      "type": "Government",
+      "id": "US Department of Labor"
+    },
+    {
+      "type": "Other",
+      "id": "website to build artificial intelligence skills"
+    },
+    {
+      "type": "Other",
+      "id": "AI-focused Registered Apprenticeship programs"
+    },
+    {
+      "type": "Company",
+      "id": "ThredUp"
+    },
+    {
+      "type": "Person",
+      "id": "American high school student"
+    },
+    {
+      "type": "Other",
+      "id": "1.5 million previously unknown objects"
+    },
+    {
+      "type": "Other",
+      "id": "scientists"
+    },
+    {
+      "type": "Organization",
+      "id": "PYMNTS.com"
+    },
+    {
+      "type": "Other",
+      "id": "31%"
+    },
+    {
+      "type": "Other",
+      "id": "Product Search"
+    },
+    {
+      "type": "Company",
+      "id": "Anthropic"
+    },
+    {
+      "type": "Organization",
+      "id": "Wall Street Giants"
+    },
+    {
+      "type": "Organization",
+      "id": "Elon University"
+    },
+    {
+      "type": "Event",
+      "id": "AI Summit"
+    },
+    {
+      "type": "Company",
+      "id": "Telefónica"
+    },
+    {
+      "type": "Other",
+      "id": "The Future of AI: When Artificial Intelligence Stops Responding… and Starts Deciding"
+    },
+    {
+      "type": "Organization",
+      "id": "Eurasia Review"
+    },
+    {
+      "type": "Other",
+      "id": "Swiss prosperity"
+    },
+    {
+      "type": "Other",
+      "id": "Will AI Secure Or Shake Swiss Prosperity? – Analysis"
+    },
+    {
+      "type": "Organization",
+      "id": "MarketBeat"
+    },
+    {
+      "type": "Event",
+      "id": "May 4th"
+    },
+    {
+      "type": "Organization",
+      "id": "Ohio University"
+    },
+    {
+      "type": "Topic",
+      "id": "future of AI"
+    },
+    {
+      "type": "Organization",
+      "id": "Agweek"
+    },
+    {
+      "type": "Other",
+      "id": "$4 Billion"
+    },
+    {
+      "type": "Other",
+      "id": "Old New Jersey Airport"
+    },
+    {
+      "type": "Product",
+      "id": "AI Data Center"
+    },
+    {
+      "type": "Government",
+      "id": "China"
+    },
+    {
+      "type": "Organization",
+      "id": "Nature"
+    },
+    {
+      "type": "Other",
+      "id": "deployment efficiency in China’s power system"
+    },
+    {
+      "type": "Other",
+      "id": "Perfect Scam"
+    },
+    {
+      "type": "Other",
+      "id": "AI Wrote the Perfect Scam and Now Fights It"
+    },
+    {
+      "type": "Company",
+      "id": "SAP"
+    },
+    {
+      "type": "Company",
+      "id": "Dremio"
+    },
+    {
+      "type": "Location",
+      "id": "New Mexico"
+    },
+    {
+      "type": "Other",
+      "id": "New Mexico lab"
+    },
+    {
+      "type": "Other",
+      "id": "1.4 million gallons of water a day"
+    },
+    {
+      "type": "Government",
+      "id": "Trump administration"
+    },
+    {
+      "type": "Product",
+      "id": "Mythos"
+    },
+    {
+      "type": "Other",
+      "id": "mandatory pre-release vetting of AI models"
+    },
+    {
+      "type": "Other",
+      "id": "policy reversal"
+    },
+    {
+      "type": "Event",
+      "id": "Met Gala"
+    },
+    {
+      "type": "Other",
+      "id": "AI Brings Met Gala Styling Power to Every Closet"
+    },
+    {
+      "type": "Product",
+      "id": "AI-powered Robots"
+    },
+    {
+      "type": "Organization",
+      "id": "IFR International Federation of Robotics"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T22:35:24+00:00"
+    },
+    {
+      "type": "Other",
+      "id": "No Digital Content Is Safe From Generative AI"
+    },
+    {
+      "type": "Organization",
+      "id": "Eye On Annapolis"
+    },
+    {
+      "type": "Other",
+      "id": "The Art of AI Stealth: How to Use a Free AI Detector and Bypasser Like a Pro"
+    },
+    {
+      "type": "Government",
+      "id": "CT"
+    },
+    {
+      "type": "Organization",
+      "id": "Hartford Courant"
+    },
+    {
+      "type": "Topic",
+      "id": "artificial intelligence regulations"
+    },
+    {
+      "type": "Other",
+      "id": "CT adding artificial intelligence regulations"
+    },
+    {
+      "type": "Government",
+      "id": "Colorado"
+    },
+    {
+      "type": "Topic",
+      "id": "2024 AI law"
+    },
+    {
+      "type": "Other",
+      "id": "bill"
+    },
+    {
+      "type": "Company",
+      "id": "Opal"
+    },
+    {
+      "type": "Organization",
+      "id": "Marketing Dive"
+    },
+    {
+      "type": "Other",
+      "id": "AI ALIGNMENT TAX"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04"
+    },
+    {
+      "type": "Topic",
+      "id": "AI Infrastructure"
+    },
+    {
+      "type": "Organization",
+      "id": "Energy Intelligence"
+    },
+    {
+      "type": "Other",
+      "id": "Energy Demand Forecasts"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T20:34:59+00:00"
+    },
+    {
+      "type": "Organization",
+      "id": "The Wealth Advisor"
+    },
+    {
+      "type": "Other",
+      "id": "Current Earnings Strength"
+    },
+    {
+      "type": "Topic",
+      "id": "Capital Investment In Artificial Intelligence"
+    },
+    {
+      "type": "Product",
+      "id": "IBM Db2 Genius Hub"
+    },
+    {
+      "type": "Product",
+      "id": "Google Vertex AI"
+    },
+    {
+      "type": "Product",
+      "id": "Intel Gaudi"
+    },
+    {
+      "type": "Product",
+      "id": "Db2 Genius Hub"
+    },
+    {
+      "type": "Product",
+      "id": "Intel Gaudi 3"
+    },
+    {
+      "type": "Organization",
+      "id": "Forbes"
+    },
+    {
+      "type": "Topic",
+      "id": "Accessibility"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T02:16:33+00:00"
+    },
+    {
+      "type": "Other",
+      "id": "Artificial Intelligence for Humanity Prize"
+    },
+    {
+      "type": "Organization",
+      "id": "ICTworks"
+    },
+    {
+      "type": "Other",
+      "id": "$150,000"
+    },
+    {
+      "type": "Company",
+      "id": "Palantir"
+    },
+    {
+      "type": "Company",
+      "id": "Arista"
+    },
+    {
+      "type": "Company",
+      "id": "CoreWeave"
+    },
+    {
+      "type": "Other",
+      "id": "AI Stocks"
+    },
+    {
+      "type": "Company",
+      "id": "Oracle"
+    },
+    {
+      "type": "Other",
+      "id": "Cloud"
+    },
+    {
+      "type": "Company",
+      "id": "IBM and Oracle"
+    },
+    {
+      "type": "Topic",
+      "id": "artificial intelligence and Cloud"
+    },
+    {
+      "type": "Event",
+      "id": "Formula One"
+    },
+    {
+      "type": "Organization",
+      "id": "The Japan Times"
+    },
+    {
+      "type": "Other",
+      "id": "AI becoming part of the race for Formula One and its teams"
+    },
+    {
+      "type": "Person",
+      "id": "Italy’s second-richest man"
+    },
+    {
+      "type": "Organization",
+      "id": "ECOticias.com"
+    },
+    {
+      "type": "Topic",
+      "id": "F1"
+    },
+    {
+      "type": "Organization",
+      "id": "AutoRacing1.com"
+    },
+    {
+      "type": "Product",
+      "id": "IBM Cyber Fraud"
+    },
+    {
+      "type": "Other",
+      "id": "Fraud Investigation"
+    },
+    {
+      "type": "Organization",
+      "id": "The Globe and Mail"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T19:54:47+00:00"
+    },
+    {
+      "type": "Other",
+      "id": "Wall Street"
+    },
+    {
+      "type": "Other",
+      "id": "Enterprise AI Firm"
+    },
+    {
+      "type": "Organization",
+      "id": "Fast Company"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T18:18:46+00:00"
+    },
+    {
+      "type": "Event",
+      "id": "Pacific Operator Training Day"
+    },
+    {
+      "type": "Organization",
+      "id": "pacaf.af.mil"
+    },
+    {
+      "type": "Organization",
+      "id": "Payment Networks"
+    },
+    {
+      "type": "Topic",
+      "id": "agentic commerce"
+    },
+    {
+      "type": "Other",
+      "id": "Payment Networks Ready Infrastructure for Agentic Commerce at Scale"
+    },
+    {
+      "type": "Government",
+      "id": "US"
+    },
+    {
+      "type": "Topic",
+      "id": "warfare"
+    },
+    {
+      "type": "Organization",
+      "id": "IBM Consulting"
+    },
+    {
+      "type": "Product",
+      "id": "enterprise-scale agentic AI platform"
+    },
+    {
+      "type": "Product",
+      "id": "AWS"
+    },
+    {
+      "type": "Company",
+      "id": "FIS"
+    },
+    {
+      "type": "Topic",
+      "id": "Agent-First Banks"
+    },
+    {
+      "type": "Product",
+      "id": "Copilot"
+    },
+    {
+      "type": "Other",
+      "id": "20M"
+    },
+    {
+      "type": "Other",
+      "id": "After the Bell"
+    },
+    {
+      "type": "Location",
+      "id": "Capitol Hill"
+    },
+    {
+      "type": "Organization",
+      "id": "Punchbowl News"
+    },
+    {
+      "type": "Topic",
+      "id": "artificial intelligence framework"
+    },
+    {
+      "type": "Organization",
+      "id": "AI’s hottest private companies"
+    },
+    {
+      "type": "Topic",
+      "id": "crypto shadow market"
+    },
+    {
+      "type": "Organization",
+      "id": "The Packer"
+    },
+    {
+      "type": "Other",
+      "id": "Fresh Produce Supply Chain"
+    },
+    {
+      "type": "Other",
+      "id": "How Artificial Intelligence Is Transforming the Fresh Produce Supply Chain"
+    },
+    {
+      "type": "Company",
+      "id": "Cisco"
+    },
+    {
+      "type": "Company",
+      "id": "Astrix"
+    },
+    {
+      "type": "Organization",
+      "id": "WCBU Peoria"
+    },
+    {
+      "type": "Other",
+      "id": "Anniston, Ala."
+    },
+    {
+      "type": "Person",
+      "id": "Consultant"
+    },
+    {
+      "type": "Organization",
+      "id": "Chinese court"
+    },
+    {
+      "type": "Other",
+      "id": "AI is more efficient is not enough reason to lay off staff"
+    },
+    {
+      "type": "Other",
+      "id": "AI is more efficient"
+    },
+    {
+      "type": "Other",
+      "id": "next generation autonomous capabilities"
+    },
+    {
+      "type": "Government",
+      "id": "Anoka County"
+    },
+    {
+      "type": "Product",
+      "id": "AI dispatcher"
+    },
+    {
+      "type": "Topic",
+      "id": "non-emergency calls"
+    },
+    {
+      "type": "Event",
+      "id": "Memorial Day weekend"
+    },
+    {
+      "type": "Product",
+      "id": "Dataset Q&A"
+    },
+    {
+      "type": "Company",
+      "id": "AITX"
+    },
+    {
+      "type": "Event",
+      "id": "LD Micro Invitational XVI"
+    },
+    {
+      "type": "Organization",
+      "id": "GlobeNewswire"
+    },
+    {
+      "type": "Other",
+      "id": "Private Equity"
+    },
+    {
+      "type": "Company",
+      "id": "Anthropic, OpenAI"
+    },
+    {
+      "type": "Person",
+      "id": "Zuckerberg"
+    },
+    {
+      "type": "Organization",
+      "id": "Futurism"
+    },
+    {
+      "type": "Other",
+      "id": "Human Biology at the Cellular Level"
+    },
+    {
+      "type": "Other",
+      "id": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level"
+    },
+    {
+      "type": "Other",
+      "id": "competitive advantage in cybersecurity"
+    },
+    {
+      "type": "Other",
+      "id": "New Report"
+    },
+    {
+      "type": "Other",
+      "id": "Study"
+    },
+    {
+      "type": "Organization",
+      "id": "Britannica"
+    },
+    {
+      "type": "Organization",
+      "id": "MIT Technology Review"
+    },
+    {
+      "type": "Other",
+      "id": "2026-04-21T07:00:00+00:00"
+    },
+    {
+      "type": "Other",
+      "id": "Peer review in the time of artificial intelligence"
+    },
+    {
+      "type": "Person",
+      "id": "Andy Jassy"
+    },
+    {
+      "type": "Company",
+      "id": "Amazon"
+    },
+    {
+      "type": "Other",
+      "id": "Amazon investors will be rewarded by all its AI spending"
+    },
+    {
+      "type": "Product",
+      "id": "HUMAIN ONE"
+    },
+    {
+      "type": "Other",
+      "id": "enterprise-grade operating system"
+    },
+    {
+      "type": "Organization",
+      "id": "cio.com"
+    },
+    {
+      "type": "Other",
+      "id": "2026-05-04T14:12:29+00:00"
+    },
+    {
+      "type": "Organization",
+      "id": "The American Action Forum"
+    },
+    {
+      "type": "Topic",
+      "id": "natural gas"
+    },
+    {
+      "type": "Event",
+      "id": "AI Data Center Power Surge"
+    },
+    {
+      "type": "Organization",
+      "id": "InfoWorld"
+    },
+    {
+      "type": "Other",
+      "id": "Improving AI agents through better evaluations"
+    },
+    {
+      "type": "Organization",
+      "id": "Anadolu Ajansı"
+    },
+    {
+      "type": "Organization",
+      "id": "UK breast screening programme"
+    },
+    {
+      "type": "Event",
+      "id": "2026-05-02"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "CONSIDERS_VETTING",
+      "chunk_id": "article_001_white-house-considers-vetting-a-i-models-before-_chunk_01",
+      "doc_id": "article_001_white-house-considers-vetting-a-i-models-before-",
+      "title": "White House Considers Vetting A.I. Models Before They Are Released - The New York Times",
+      "source": "White House",
+      "target": "A.I. Models",
+      "key": 0
+    },
+    {
+      "relation": "CONSIDERS",
+      "chunk_id": "article_006_white-house-considers-government-reviews-for-ai-_chunk_01",
+      "doc_id": "article_006_white-house-considers-government-reviews-for-ai-",
+      "title": "White House considers government reviews for AI models, NYT reports - Reuters",
+      "source": "White House",
+      "target": "government reviews for AI models",
+      "key": 0
+    },
+    {
+      "relation": "POSTED",
+      "chunk_id": "article_008_white-house-posts-ai-star-wars-picture-of-trump-_chunk_01",
+      "doc_id": "article_008_white-house-posts-ai-star-wars-picture-of-trump-",
+      "title": "White House posts AI Star Wars picture of Trump for May 4 - KOMO",
+      "source": "White House",
+      "target": "AI Star Wars picture of Trump",
+      "key": 0
+    },
+    {
+      "relation": "POSTED",
+      "chunk_id": "article_097_white-house-posts-ai-star-wars-picture-of-trump-_chunk_01",
+      "doc_id": "article_097_white-house-posts-ai-star-wars-picture-of-trump-",
+      "title": "White House posts AI Star Wars picture of Trump for May 4 - mynews4.com",
+      "source": "White House",
+      "target": "AI Star Wars picture of Trump",
+      "key": 1
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_001_white-house-considers-vetting-a-i-models-before-_chunk_01",
+      "doc_id": "article_001_white-house-considers-vetting-a-i-models-before-",
+      "title": "White House Considers Vetting A.I. Models Before They Are Released - The New York Times",
+      "source": "A.I. Models",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_001_white-house-considers-vetting-a-i-models-before-_chunk_01",
+      "doc_id": "article_001_white-house-considers-vetting-a-i-models-before-",
+      "title": "White House Considers Vetting A.I. Models Before They Are Released - The New York Times",
+      "source": "The New York Times",
+      "target": "A.I. Models",
+      "key": 0
+    },
+    {
+      "relation": "IS_TOPIC_OF",
+      "chunk_id": "article_010_prediction-this-will-be-the-top-performing-artif_chunk_01",
+      "doc_id": "article_010_prediction-this-will-be-the-top-performing-artif",
+      "title": "Prediction: This Will Be the Top-Performing Artificial Intelligence (AI) Semiconductor Stock Over the Next Year. (Hint: It's Not Nvidia, Broadcom, or Micron.) - Yahoo Finance",
+      "source": "artificial intelligence",
+      "target": "Yahoo Finance",
+      "key": 0
+    },
+    {
+      "relation": "THREATENS",
+      "chunk_id": "article_023_why-artificial-intelligence-displacement-threate_chunk_01",
+      "doc_id": "article_023_why-artificial-intelligence-displacement-threate",
+      "title": "Why artificial intelligence displacement threatens medical specialties - KevinMD.com",
+      "source": "artificial intelligence",
+      "target": "medical specialties",
+      "key": 0
+    },
+    {
+      "relation": "IS_DISCUSSED_IN",
+      "chunk_id": "article_038_when-will-artificial-intelligence-be-able-to-pul_chunk_01",
+      "doc_id": "article_038_when-will-artificial-intelligence-be-able-to-pul",
+      "title": "When will artificial intelligence be able to pull a calf? - Agweek",
+      "source": "artificial intelligence",
+      "target": "Agweek",
+      "key": 0
+    },
+    {
+      "relation": "DEPENDS_ON",
+      "chunk_id": "article_041_net-electricity-savings-from-artificial-intellig_chunk_01",
+      "doc_id": "article_041_net-electricity-savings-from-artificial-intellig",
+      "title": "Net electricity savings from artificial intelligence depend on deployment efficiency in China’s power system - Nature",
+      "source": "artificial intelligence",
+      "target": "deployment efficiency in China’s power system",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_041_net-electricity-savings-from-artificial-intellig_chunk_01",
+      "doc_id": "article_041_net-electricity-savings-from-artificial-intellig",
+      "title": "Net electricity savings from artificial intelligence depend on deployment efficiency in China’s power system - Nature",
+      "source": "artificial intelligence",
+      "target": "Nature",
+      "key": 0
+    },
+    {
+      "relation": "GIVES",
+      "chunk_id": "article_088_new-report-shows-how-ai-gives-cybersecurity-comp_chunk_01",
+      "doc_id": "article_088_new-report-shows-how-ai-gives-cybersecurity-comp",
+      "title": "New Report Shows How AI Gives Cybersecurity Competitive Advantage - Eurasia Review",
+      "source": "artificial intelligence",
+      "target": "competitive advantage in cybersecurity",
+      "key": 0
+    },
+    {
+      "relation": "EVALUATED_IN",
+      "chunk_id": "article_100_economic-evaluation-of-artificial-intelligence-f_chunk_01",
+      "doc_id": "article_100_economic-evaluation-of-artificial-intelligence-f",
+      "title": "Economic evaluation of artificial intelligence for cancer detection in the UK breast screening programme - Nature",
+      "source": "artificial intelligence",
+      "target": "UK breast screening programme",
+      "key": 0
+    },
+    {
+      "relation": "JOIN",
+      "chunk_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-_chunk_01",
+      "doc_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-",
+      "title": "Meet 3 Upcoming Monster Artificial Intelligence (AI) IPOs That Will Soon Join Meta, Tesla, and Broadcom in the $1 Trillion Club - The Motley Fool",
+      "source": "Meta",
+      "target": "$1_TRILLION_CLUB",
+      "key": 0
+    },
+    {
+      "relation": "JOIN",
+      "chunk_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-_chunk_01",
+      "doc_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-",
+      "title": "Meet 3 Upcoming Monster Artificial Intelligence (AI) IPOs That Will Soon Join Meta, Tesla, and Broadcom in the $1 Trillion Club - The Motley Fool",
+      "source": "Tesla",
+      "target": "$1_TRILLION_CLUB",
+      "key": 0
+    },
+    {
+      "relation": "JOIN",
+      "chunk_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-_chunk_01",
+      "doc_id": "article_002_meet-3-upcoming-monster-artificial-intelligence-",
+      "title": "Meet 3 Upcoming Monster Artificial Intelligence (AI) IPOs That Will Soon Join Meta, Tesla, and Broadcom in the $1 Trillion Club - The Motley Fool",
+      "source": "Broadcom",
+      "target": "$1_TRILLION_CLUB",
+      "key": 0
+    },
+    {
+      "relation": "UNVEILS",
+      "chunk_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru_chunk_01",
+      "doc_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru",
+      "title": "IBM unveils its blueprint to help enterprises run AI at the core of their business - Network World",
+      "source": "IBM",
+      "target": "blueprint",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHES",
+      "chunk_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai_chunk_01",
+      "doc_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai",
+      "title": "IBM Db2 Genius Hub now supports Google Vertex AI and Intel Gaudi for AI inferencing - IBM",
+      "source": "IBM",
+      "target": "IBM Db2 Genius Hub",
+      "key": 0
+    },
+    {
+      "relation": "EXPANDS_PARTNERSHIP_WITH",
+      "chunk_id": "article_060_ibm-and-oracle-expand-partnership-to-help-organi_chunk_01",
+      "doc_id": "article_060_ibm-and-oracle-expand-partnership-to-help-organi",
+      "title": "IBM and Oracle Expand Partnership to Help Organizations Modernize with AI and Cloud - IBM Newsroom",
+      "source": "IBM",
+      "target": "Oracle",
+      "key": 0
+    },
+    {
+      "relation": "CONDUCTS",
+      "chunk_id": "article_089_ibm-study-ceos-are-reshaping-c-suite-roles-for-t_chunk_01",
+      "doc_id": "article_089_ibm-study-ceos-are-reshaping-c-suite-roles-for-t",
+      "title": "IBM Study: CEOs are Reshaping C-suite Roles for the AI Era - IBM Newsroom",
+      "source": "IBM",
+      "target": "Study",
+      "key": 0
+    },
+    {
+      "relation": "AIDS",
+      "chunk_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru_chunk_01",
+      "doc_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru",
+      "title": "IBM unveils its blueprint to help enterprises run AI at the core of their business - Network World",
+      "source": "blueprint",
+      "target": "enterprises",
+      "key": 0
+    },
+    {
+      "relation": "FOCUSES_ON",
+      "chunk_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru_chunk_01",
+      "doc_id": "article_003_ibm-unveils-its-blueprint-to-help-enterprises-ru",
+      "title": "IBM unveils its blueprint to help enterprises run AI at the core of their business - Network World",
+      "source": "blueprint",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "SEES",
+      "chunk_id": "article_004_irs-sees-ai-as-key-to-accelerate-workforce-train_chunk_01",
+      "doc_id": "article_004_irs-sees-ai-as-key-to-accelerate-workforce-train",
+      "title": "IRS sees AI as key to accelerate workforce training - Federal News Network",
+      "source": "IRS",
+      "target": "AI",
+      "key": 0
+    },
+    {
+      "relation": "AIMS_TO_ACCELERATE",
+      "chunk_id": "article_004_irs-sees-ai-as-key-to-accelerate-workforce-train_chunk_01",
+      "doc_id": "article_004_irs-sees-ai-as-key-to-accelerate-workforce-train",
+      "title": "IRS sees AI as key to accelerate workforce training - Federal News Network",
+      "source": "IRS",
+      "target": "workforce training",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_031_product-search-dominates-as-31-use-ai-for-links-_chunk_01",
+      "doc_id": "article_031_product-search-dominates-as-31-use-ai-for-links-",
+      "title": "Product Search Dominates as 31% Use AI for Links - PYMNTS.com",
+      "source": "AI",
+      "target": "Product Search",
+      "key": 0
+    },
+    {
+      "relation": "WROTE",
+      "chunk_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn_chunk_01",
+      "doc_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn",
+      "title": "AI Wrote the Perfect Scam and Now Fights It - PYMNTS.com",
+      "source": "AI",
+      "target": "Perfect Scam",
+      "key": 0
+    },
+    {
+      "relation": "FIGHTS",
+      "chunk_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn_chunk_01",
+      "doc_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn",
+      "title": "AI Wrote the Perfect Scam and Now Fights It - PYMNTS.com",
+      "source": "AI",
+      "target": "Perfect Scam",
+      "key": 1
+    },
+    {
+      "relation": "BRINGS_STYLING_POWER_TO",
+      "chunk_id": "article_046_ai-brings-met-gala-styling-power-to-every-closet_chunk_01",
+      "doc_id": "article_046_ai-brings-met-gala-styling-power-to-every-closet",
+      "title": "AI Brings Met Gala Styling Power to Every Closet - PYMNTS.com",
+      "source": "AI",
+      "target": "Met Gala",
+      "key": 0
+    },
+    {
+      "relation": "IS_A",
+      "chunk_id": "article_067_ai-can-write-a-song-it-can-t-build-a-career-fast_chunk_01",
+      "doc_id": "article_067_ai-can-write-a-song-it-can-t-build-a-career-fast",
+      "title": "AI Can Write a Song. It Can’t Build a Career. - Fast Company",
+      "source": "AI",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "TALKS_ABOUT",
+      "chunk_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-_chunk_01",
+      "doc_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-",
+      "title": "Steven Soderbergh Talks AI, John Lennon Doc & More - Deadline",
+      "source": "Steven Soderbergh",
+      "target": "AI",
+      "key": 0
+    },
+    {
+      "relation": "TALKS_ABOUT",
+      "chunk_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-_chunk_01",
+      "doc_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-",
+      "title": "Steven Soderbergh Talks AI, John Lennon Doc & More - Deadline",
+      "source": "Steven Soderbergh",
+      "target": "John Lennon Doc",
+      "key": 0
+    },
+    {
+      "relation": "FEATURED_IN",
+      "chunk_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-_chunk_01",
+      "doc_id": "article_005_steven-soderbergh-talks-ai-john-lennon-doc-more-",
+      "title": "Steven Soderbergh Talks AI, John Lennon Doc & More - Deadline",
+      "source": "Steven Soderbergh",
+      "target": "Deadline",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_BY",
+      "chunk_id": "article_006_white-house-considers-government-reviews-for-ai-_chunk_01",
+      "doc_id": "article_006_white-house-considers-government-reviews-for-ai-",
+      "title": "White House considers government reviews for AI models, NYT reports - Reuters",
+      "source": "New York Times",
+      "target": "Reuters",
+      "key": 0
+    },
+    {
+      "relation": "HEARING_IN",
+      "chunk_id": "article_007_artifical-intelligence-bill-to-get-first-committ_chunk_01",
+      "doc_id": "article_007_artifical-intelligence-bill-to-get-first-committ",
+      "title": "Artifical intelligence bill to get first committee hearing as 10-day clock starts in the Colorado legislature - The Denver Post",
+      "source": "artificial intelligence bill",
+      "target": "Colorado legislature",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_BY",
+      "chunk_id": "article_007_artifical-intelligence-bill-to-get-first-committ_chunk_01",
+      "doc_id": "article_007_artifical-intelligence-bill-to-get-first-committ",
+      "title": "Artifical intelligence bill to get first committee hearing as 10-day clock starts in the Colorado legislature - The Denver Post",
+      "source": "artificial intelligence bill",
+      "target": "The Denver Post",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_008_white-house-posts-ai-star-wars-picture-of-trump-_chunk_01",
+      "doc_id": "article_008_white-house-posts-ai-star-wars-picture-of-trump-",
+      "title": "White House posts AI Star Wars picture of Trump for May 4 - KOMO",
+      "source": "AI Star Wars picture of Trump",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_097_white-house-posts-ai-star-wars-picture-of-trump-_chunk_01",
+      "doc_id": "article_097_white-house-posts-ai-star-wars-picture-of-trump-",
+      "title": "White House posts AI Star Wars picture of Trump for May 4 - mynews4.com",
+      "source": "AI Star Wars picture of Trump",
+      "target": "artificial intelligence",
+      "key": 1
+    },
+    {
+      "relation": "SUPPORTED",
+      "chunk_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai_chunk_01",
+      "doc_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai",
+      "title": "OpenAI, Google, and Microsoft Back Bill to Fund ‘AI Literacy’ in Schools - 404 Media",
+      "source": "OpenAI",
+      "target": "AI Literacy",
+      "key": 0
+    },
+    {
+      "relation": "RAISED",
+      "chunk_id": "article_039_openai-raises-4-billion-to-help-enterprises-depl_chunk_01",
+      "doc_id": "article_039_openai-raises-4-billion-to-help-enterprises-depl",
+      "title": "OpenAI Raises $4 Billion to Help Enterprises Deploy AI - PYMNTS.com",
+      "source": "OpenAI",
+      "target": "$4 Billion",
+      "key": 0
+    },
+    {
+      "relation": "DEPLOYS",
+      "chunk_id": "article_039_openai-raises-4-billion-to-help-enterprises-depl_chunk_01",
+      "doc_id": "article_039_openai-raises-4-billion-to-help-enterprises-depl",
+      "title": "OpenAI Raises $4 Billion to Help Enterprises Deploy AI - PYMNTS.com",
+      "source": "OpenAI",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PARTNERS_WITH",
+      "chunk_id": "article_086_anthropic-openai-team-with-private-equity-to-rev_chunk_01",
+      "doc_id": "article_086_anthropic-openai-team-with-private-equity-to-rev",
+      "title": "Anthropic, OpenAI Team with Private Equity to Rev Up AI Adoption - The Daily Upside",
+      "source": "OpenAI",
+      "target": "Private Equity",
+      "key": 0
+    },
+    {
+      "relation": "SUPPORTED",
+      "chunk_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai_chunk_01",
+      "doc_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai",
+      "title": "OpenAI, Google, and Microsoft Back Bill to Fund ‘AI Literacy’ in Schools - 404 Media",
+      "source": "Google",
+      "target": "AI Literacy",
+      "key": 0
+    },
+    {
+      "relation": "LEADS",
+      "chunk_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal_chunk_01",
+      "doc_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal",
+      "title": "AI Stocks: Winners Shift As Google Leads With Palantir, Arista, CoreWeave Earnings On Deck - Investor's Business Daily",
+      "source": "Google",
+      "target": "Palantir",
+      "key": 0
+    },
+    {
+      "relation": "LEADS",
+      "chunk_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal_chunk_01",
+      "doc_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal",
+      "title": "AI Stocks: Winners Shift As Google Leads With Palantir, Arista, CoreWeave Earnings On Deck - Investor's Business Daily",
+      "source": "Google",
+      "target": "Arista",
+      "key": 0
+    },
+    {
+      "relation": "LEADS",
+      "chunk_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal_chunk_01",
+      "doc_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal",
+      "title": "AI Stocks: Winners Shift As Google Leads With Palantir, Arista, CoreWeave Earnings On Deck - Investor's Business Daily",
+      "source": "Google",
+      "target": "CoreWeave",
+      "key": 0
+    },
+    {
+      "relation": "SUPPORTED",
+      "chunk_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai_chunk_01",
+      "doc_id": "article_009_openai-google-and-microsoft-back-bill-to-fund-ai",
+      "title": "OpenAI, Google, and Microsoft Back Bill to Fund ‘AI Literacy’ in Schools - 404 Media",
+      "source": "Microsoft",
+      "target": "AI Literacy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PAYING_USERS",
+      "chunk_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u_chunk_01",
+      "doc_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u",
+      "title": "Microsoft now has more than 20M paying Copilot users - Computerworld",
+      "source": "Microsoft",
+      "target": "20M",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_PRODUCT",
+      "chunk_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u_chunk_01",
+      "doc_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u",
+      "title": "Microsoft now has more than 20M paying Copilot users - Computerworld",
+      "source": "Microsoft",
+      "target": "Copilot",
+      "key": 0
+    },
+    {
+      "relation": "ADVANCE",
+      "chunk_id": "article_011_colorado-lawmakers-advance-rewrite-of-2024-law-t_chunk_01",
+      "doc_id": "article_011_colorado-lawmakers-advance-rewrite-of-2024-law-t",
+      "title": "Colorado lawmakers advance rewrite of 2024 law to regulate artificial intelligence - Colorado Politics",
+      "source": "Colorado lawmakers",
+      "target": "2024 law",
+      "key": 0
+    },
+    {
+      "relation": "REGULATE",
+      "chunk_id": "article_011_colorado-lawmakers-advance-rewrite-of-2024-law-t_chunk_01",
+      "doc_id": "article_011_colorado-lawmakers-advance-rewrite-of-2024-law-t",
+      "title": "Colorado lawmakers advance rewrite of 2024 law to regulate artificial intelligence - Colorado Politics",
+      "source": "2024 law",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "ORGANIZED_BY",
+      "chunk_id": "article_012_seniors-bridge-to-ai-artificial-intelligence-tow_chunk_01",
+      "doc_id": "article_012_seniors-bridge-to-ai-artificial-intelligence-tow",
+      "title": "Seniors Bridge to AI Artificial Intelligence - Township of Scotch Plains, NJ (.gov)",
+      "source": "Seniors Bridge to AI Artificial Intelligence",
+      "target": "Township of Scotch Plains",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_012_seniors-bridge-to-ai-artificial-intelligence-tow_chunk_01",
+      "doc_id": "article_012_seniors-bridge-to-ai-artificial-intelligence-tow",
+      "title": "Seniors Bridge to AI Artificial Intelligence - Township of Scotch Plains, NJ (.gov)",
+      "source": "Seniors Bridge to AI Artificial Intelligence",
+      "target": "Artificial Intelligence",
+      "key": 0
+    },
+    {
+      "relation": "IS_TOPIC_OF",
+      "chunk_id": "article_021_artificial-intelligence-in-defense-contracting-w_chunk_01",
+      "doc_id": "article_021_artificial-intelligence-in-defense-contracting-w",
+      "title": "Artificial Intelligence in Defense Contracting- What Contractors Need to Know Now - The National Law Review",
+      "source": "Artificial Intelligence",
+      "target": "The National Law Review",
+      "key": 0
+    },
+    {
+      "relation": "HAS_TOPIC",
+      "chunk_id": "article_057_artificial-intelligence-has-one-chance-to-get-ac_chunk_01",
+      "doc_id": "article_057_artificial-intelligence-has-one-chance-to-get-ac",
+      "title": "Artificial Intelligence Has One Chance To Get Accessibility Right - Forbes",
+      "source": "Artificial Intelligence",
+      "target": "Accessibility",
+      "key": 0
+    },
+    {
+      "relation": "BECOMES_PART_OF",
+      "chunk_id": "article_061_ai-becoming-part-of-the-race-for-formula-one-and_chunk_01",
+      "doc_id": "article_061_ai-becoming-part-of-the-race-for-formula-one-and",
+      "title": "AI becoming part of the race for Formula One and its teams - The Japan Times",
+      "source": "Artificial Intelligence",
+      "target": "Formula One",
+      "key": 0
+    },
+    {
+      "relation": "IS_USED_IN",
+      "chunk_id": "article_063_artificial-intelligence-ai-in-f1-from-design-to-_chunk_01",
+      "doc_id": "article_063_artificial-intelligence-ai-in-f1-from-design-to-",
+      "title": "Artificial Intelligence (AI) in F1 – From, Design to Pit-Wall Strategy to Fan Experience - AutoRacing1.com",
+      "source": "Artificial Intelligence",
+      "target": "F1",
+      "key": 0
+    },
+    {
+      "relation": "TRANSFORMS",
+      "chunk_id": "article_077_how-artificial-intelligence-is-transforming-the-_chunk_01",
+      "doc_id": "article_077_how-artificial-intelligence-is-transforming-the-",
+      "title": "How Artificial Intelligence Is Transforming the Fresh Produce Supply Chain - The Packer",
+      "source": "Artificial Intelligence",
+      "target": "Fresh Produce Supply Chain",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_090_artificial-intelligence-machine-learning-robotic_chunk_01",
+      "doc_id": "article_090_artificial-intelligence-machine-learning-robotic",
+      "title": "Artificial intelligence - Machine Learning, Robotics, Algorithms - Britannica",
+      "source": "Artificial Intelligence",
+      "target": "Britannica",
+      "key": 0
+    },
+    {
+      "relation": "EXPLAINS",
+      "chunk_id": "article_013_doe-explains-artificial-intelligence-department-_chunk_01",
+      "doc_id": "article_013_doe-explains-artificial-intelligence-department-",
+      "title": "DOE Explains...Artificial Intelligence - Department of Energy (.gov)",
+      "source": "Department of Energy",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "DISSECTING",
+      "chunk_id": "article_014_may-4-colorado-chamber-office-hours-dissecting-a_chunk_01",
+      "doc_id": "article_014_may-4-colorado-chamber-office-hours-dissecting-a",
+      "title": "May 4 \"Colorado Chamber Office Hours\": Dissecting artificial-intelligence rules - The Sum and Substance",
+      "source": "Colorado Chamber Office Hours",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_014_may-4-colorado-chamber-office-hours-dissecting-a_chunk_01",
+      "doc_id": "article_014_may-4-colorado-chamber-office-hours-dissecting-a",
+      "title": "May 4 \"Colorado Chamber Office Hours\": Dissecting artificial-intelligence rules - The Sum and Substance",
+      "source": "Colorado Chamber Office Hours",
+      "target": "The Sum and Substance",
+      "key": 0
+    },
+    {
+      "relation": "IS_ON_THE_RISE",
+      "chunk_id": "article_015_job-losses-from-artificial-intelligence-is-on-th_chunk_01",
+      "doc_id": "article_015_job-losses-from-artificial-intelligence-is-on-th",
+      "title": "Job Losses From Artificial Intelligence is On the Rise, Hollywood Responds - El Paso Herald Post",
+      "source": "Job Losses From Artificial Intelligence",
+      "target": "Hollywood Response",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_BY",
+      "chunk_id": "article_015_job-losses-from-artificial-intelligence-is-on-th_chunk_01",
+      "doc_id": "article_015_job-losses-from-artificial-intelligence-is-on-th",
+      "title": "Job Losses From Artificial Intelligence is On the Rise, Hollywood Responds - El Paso Herald Post",
+      "source": "Job Losses From Artificial Intelligence",
+      "target": "El Paso Herald Post",
+      "key": 0
+    },
+    {
+      "relation": "RESTRUCTURING_FOR",
+      "chunk_id": "article_016_why-stanford-is-restructuring-for-ai-s-next-era-_chunk_01",
+      "doc_id": "article_016_why-stanford-is-restructuring-for-ai-s-next-era-",
+      "title": "Why Stanford is restructuring for AI’s next era - Stanford Report",
+      "source": "Stanford",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "MERGES",
+      "chunk_id": "article_025_stanford-merges-ai-and-data-science-efforts-unde_chunk_01",
+      "doc_id": "article_025_stanford-merges-ai-and-data-science-efforts-unde",
+      "title": "Stanford merges AI and data science efforts under single institute - Stanford Report",
+      "source": "Stanford",
+      "target": "artificial intelligence",
+      "key": 1
+    },
+    {
+      "relation": "INTRODUCED",
+      "chunk_id": "article_017_introducing-the-agent-performance-loop-agentcore_chunk_01",
+      "doc_id": "article_017_introducing-the-agent-performance-loop-agentcore",
+      "title": "Introducing the agent performance loop: AgentCore Optimization now in preview - Amazon Web Services",
+      "source": "Amazon Web Services",
+      "target": "AgentCore Optimization",
+      "key": 0
+    },
+    {
+      "relation": "DEVELOPS",
+      "chunk_id": "article_026_capacity-aware-inference-automatic-instance-fall_chunk_01",
+      "doc_id": "article_026_capacity-aware-inference-automatic-instance-fall",
+      "title": "Capacity-aware inference: Automatic instance fallback for SageMaker AI endpoints - Amazon Web Services",
+      "source": "Amazon Web Services",
+      "target": "SageMaker",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_027_generate-dashboards-from-natural-language-prompt_chunk_01",
+      "doc_id": "article_027_generate-dashboards-from-natural-language-prompt",
+      "title": "Generate dashboards from natural language prompts in Amazon Quick - Amazon Web Services",
+      "source": "Amazon Web Services",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "IS_A",
+      "chunk_id": "article_017_introducing-the-agent-performance-loop-agentcore_chunk_01",
+      "doc_id": "article_017_introducing-the-agent-performance-loop-agentcore",
+      "title": "Introducing the agent performance loop: AgentCore Optimization now in preview - Amazon Web Services",
+      "source": "AgentCore Optimization",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_018_the-artificial-intelligence-ai-sell-off-just-cre_chunk_01",
+      "doc_id": "article_018_the-artificial-intelligence-ai-sell-off-just-cre",
+      "title": "The Artificial Intelligence (AI) Sell-Off Just Created the Cheapest Entry Point for This Stock Since It Went Public - The Motley Fool",
+      "source": "The Motley Fool",
+      "target": "2026-05-04T20:15:00+00:00",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_018_the-artificial-intelligence-ai-sell-off-just-cre_chunk_01",
+      "doc_id": "article_018_the-artificial-intelligence-ai-sell-off-just-cre",
+      "title": "The Artificial Intelligence (AI) Sell-Off Just Created the Cheapest Entry Point for This Stock Since It Went Public - The Motley Fool",
+      "source": "The Motley Fool",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_019_navigating-the-turbulent-future-of-ai-and-work-n_chunk_01",
+      "doc_id": "article_019_navigating-the-turbulent-future-of-ai-and-work-n",
+      "title": "Navigating the Turbulent Future of AI and Work - National Academies of Sciences, Engineering, and Medicine",
+      "source": "National Academies of Sciences, Engineering, and Medicine",
+      "target": "Navigating the Turbulent Future of AI and Work",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_019_navigating-the-turbulent-future-of-ai-and-work-n_chunk_01",
+      "doc_id": "article_019_navigating-the-turbulent-future-of-ai-and-work-n",
+      "title": "Navigating the Turbulent Future of AI and Work - National Academies of Sciences, Engineering, and Medicine",
+      "source": "Navigating the Turbulent Future of AI and Work",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_020_the-ai-battlespace-artificial-intelligence-civil_chunk_01",
+      "doc_id": "article_020_the-ai-battlespace-artificial-intelligence-civil",
+      "title": "The AI Battlespace: Artificial Intelligence, Civil Stability, and the Weaponization of Trust - Small Wars Journal",
+      "source": "Small Wars Journal",
+      "target": "The AI Battlespace: Artificial Intelligence, Civil Stability, and the Weaponization of Trust",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_020_the-ai-battlespace-artificial-intelligence-civil_chunk_01",
+      "doc_id": "article_020_the-ai-battlespace-artificial-intelligence-civil",
+      "title": "The AI Battlespace: Artificial Intelligence, Civil Stability, and the Weaponization of Trust - Small Wars Journal",
+      "source": "The AI Battlespace: Artificial Intelligence, Civil Stability, and the Weaponization of Trust",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS",
+      "chunk_id": "article_022_artificial-intelligence-degree-coming-to-michiga_chunk_01",
+      "doc_id": "article_022_artificial-intelligence-degree-coming-to-michiga",
+      "title": "Artificial Intelligence degree coming to Michigan Tech next fall - myupnow.com",
+      "source": "Michigan Tech",
+      "target": "Artificial Intelligence degree",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_023_why-artificial-intelligence-displacement-threate_chunk_01",
+      "doc_id": "article_023_why-artificial-intelligence-displacement-threate",
+      "title": "Why artificial intelligence displacement threatens medical specialties - KevinMD.com",
+      "source": "KevinMD.com",
+      "target": "Why artificial intelligence displacement threatens medical specialties",
+      "key": 0
+    },
+    {
+      "relation": "CONVENES",
+      "chunk_id": "article_024_army-convenes-industry-leaders-for-ai-tabletop-e_chunk_01",
+      "doc_id": "article_024_army-convenes-industry-leaders-for-ai-tabletop-e",
+      "title": "Army convenes industry leaders for AI tabletop exercise focused on cyber defense - army.mil",
+      "source": "Army",
+      "target": "AI tabletop exercise",
+      "key": 0
+    },
+    {
+      "relation": "FOCUSED_ON",
+      "chunk_id": "article_024_army-convenes-industry-leaders-for-ai-tabletop-e_chunk_01",
+      "doc_id": "article_024_army-convenes-industry-leaders-for-ai-tabletop-e",
+      "title": "Army convenes industry leaders for AI tabletop exercise focused on cyber defense - army.mil",
+      "source": "AI tabletop exercise",
+      "target": "cyber defense",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_026_capacity-aware-inference-automatic-instance-fall_chunk_01",
+      "doc_id": "article_026_capacity-aware-inference-automatic-instance-fall",
+      "title": "Capacity-aware inference: Automatic instance fallback for SageMaker AI endpoints - Amazon Web Services",
+      "source": "SageMaker",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "GENERATES",
+      "chunk_id": "article_027_generate-dashboards-from-natural-language-prompt_chunk_01",
+      "doc_id": "article_027_generate-dashboards-from-natural-language-prompt",
+      "title": "Generate dashboards from natural language prompts in Amazon Quick - Amazon Web Services",
+      "source": "Amazon Quick",
+      "target": "dashboards from natural language prompts",
+      "key": 0
+    },
+    {
+      "relation": "PART_OF",
+      "chunk_id": "article_027_generate-dashboards-from-natural-language-prompt_chunk_01",
+      "doc_id": "article_027_generate-dashboards-from-natural-language-prompt",
+      "title": "Generate dashboards from natural language prompts in Amazon Quick - Amazon Web Services",
+      "source": "Amazon Quick",
+      "target": "Amazon Web Services",
+      "key": 0
+    },
+    {
+      "relation": "LAUNCHED",
+      "chunk_id": "article_028_us-department-of-labor-launches-website-to-build_chunk_01",
+      "doc_id": "article_028_us-department-of-labor-launches-website-to-build",
+      "title": "US Department of Labor launches website to build artificial intelligence skills, expand AI-focused Registered Apprenticeship programs - U.S. Department of Labor (.gov)",
+      "source": "US Department of Labor",
+      "target": "website to build artificial intelligence skills",
+      "key": 0
+    },
+    {
+      "relation": "EXPANDED",
+      "chunk_id": "article_028_us-department-of-labor-launches-website-to-build_chunk_01",
+      "doc_id": "article_028_us-department-of-labor-launches-website-to-build",
+      "title": "US Department of Labor launches website to build artificial intelligence skills, expand AI-focused Registered Apprenticeship programs - U.S. Department of Labor (.gov)",
+      "source": "US Department of Labor",
+      "target": "AI-focused Registered Apprenticeship programs",
+      "key": 0
+    },
+    {
+      "relation": "USES",
+      "chunk_id": "article_029_thredup-ai-agents-personalize-shopping-in-real-t_chunk_01",
+      "doc_id": "article_029_thredup-ai-agents-personalize-shopping-in-real-t",
+      "title": "ThredUp AI Agents Personalize Shopping in Real Time - PYMNTS.com",
+      "source": "ThredUp",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "USED",
+      "chunk_id": "article_030_an-american-high-school-student-used-artificial-_chunk_01",
+      "doc_id": "article_030_an-american-high-school-student-used-artificial-",
+      "title": "An American high school student used artificial intelligence to map 1.5 million previously unknown objects in space, and the result has stunned scientists who thought the sky had already been searched - ECOticias.com",
+      "source": "American high school student",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "MAPPED",
+      "chunk_id": "article_030_an-american-high-school-student-used-artificial-_chunk_01",
+      "doc_id": "article_030_an-american-high-school-student-used-artificial-",
+      "title": "An American high school student used artificial intelligence to map 1.5 million previously unknown objects in space, and the result has stunned scientists who thought the sky had already been searched - ECOticias.com",
+      "source": "American high school student",
+      "target": "1.5 million previously unknown objects",
+      "key": 0
+    },
+    {
+      "relation": "STUNNED",
+      "chunk_id": "article_030_an-american-high-school-student-used-artificial-_chunk_01",
+      "doc_id": "article_030_an-american-high-school-student-used-artificial-",
+      "title": "An American high school student used artificial intelligence to map 1.5 million previously unknown objects in space, and the result has stunned scientists who thought the sky had already been searched - ECOticias.com",
+      "source": "1.5 million previously unknown objects",
+      "target": "scientists",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn_chunk_01",
+      "doc_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn",
+      "title": "AI Wrote the Perfect Scam and Now Fights It - PYMNTS.com",
+      "source": "PYMNTS.com",
+      "target": "AI Wrote the Perfect Scam and Now Fights It",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_046_ai-brings-met-gala-styling-power-to-every-closet_chunk_01",
+      "doc_id": "article_046_ai-brings-met-gala-styling-power-to-every-closet",
+      "title": "AI Brings Met Gala Styling Power to Every Closet - PYMNTS.com",
+      "source": "PYMNTS.com",
+      "target": "AI Brings Met Gala Styling Power to Every Closet",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_069_payment-networks-ready-infrastructure-for-agenti_chunk_01",
+      "doc_id": "article_069_payment-networks-ready-infrastructure-for-agenti",
+      "title": "Payment Networks Ready Infrastructure for Agentic Commerce at Scale - PYMNTS.com",
+      "source": "PYMNTS.com",
+      "target": "Payment Networks Ready Infrastructure for Agentic Commerce at Scale",
+      "key": 0
+    },
+    {
+      "relation": "USES",
+      "chunk_id": "article_031_product-search-dominates-as-31-use-ai-for-links-_chunk_01",
+      "doc_id": "article_031_product-search-dominates-as-31-use-ai-for-links-",
+      "title": "Product Search Dominates as 31% Use AI for Links - PYMNTS.com",
+      "source": "31%",
+      "target": "AI",
+      "key": 0
+    },
+    {
+      "relation": "JOIN_FORCES_WITH",
+      "chunk_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-_chunk_01",
+      "doc_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-",
+      "title": "Anthropic and Wall Street Giants Join Forces to Create New A.I. Firm - The New York Times",
+      "source": "Anthropic",
+      "target": "Wall Street Giants",
+      "key": 0
+    },
+    {
+      "relation": "INVOLVED_IN",
+      "chunk_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-_chunk_01",
+      "doc_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-",
+      "title": "Anthropic and Wall Street Giants Join Forces to Create New A.I. Firm - The New York Times",
+      "source": "Anthropic",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "LAUNCHED",
+      "chunk_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-_chunk_01",
+      "doc_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-",
+      "title": "Anthropic Launches Enterprise AI Firm With Wall Street Giants - PYMNTS.com",
+      "source": "Anthropic",
+      "target": "Enterprise AI Firm",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-_chunk_01",
+      "doc_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-",
+      "title": "Anthropic Launches Enterprise AI Firm With Wall Street Giants - PYMNTS.com",
+      "source": "Anthropic",
+      "target": "Wall Street",
+      "key": 0
+    },
+    {
+      "relation": "ENABLES",
+      "chunk_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi_chunk_01",
+      "doc_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi",
+      "title": "FIS and Anthropic Collaborate to Enable Agent-First Banks - PYMNTS.com",
+      "source": "Anthropic",
+      "target": "Agent-First Banks",
+      "key": 0
+    },
+    {
+      "relation": "PARTNERS_WITH",
+      "chunk_id": "article_086_anthropic-openai-team-with-private-equity-to-rev_chunk_01",
+      "doc_id": "article_086_anthropic-openai-team-with-private-equity-to-rev",
+      "title": "Anthropic, OpenAI Team with Private Equity to Rev Up AI Adoption - The Daily Upside",
+      "source": "Anthropic",
+      "target": "OpenAI",
+      "key": 0
+    },
+    {
+      "relation": "PARTNERS_WITH",
+      "chunk_id": "article_086_anthropic-openai-team-with-private-equity-to-rev_chunk_01",
+      "doc_id": "article_086_anthropic-openai-team-with-private-equity-to-rev",
+      "title": "Anthropic, OpenAI Team with Private Equity to Rev Up AI Adoption - The Daily Upside",
+      "source": "Anthropic",
+      "target": "Private Equity",
+      "key": 0
+    },
+    {
+      "relation": "INVOLVED_IN",
+      "chunk_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-_chunk_01",
+      "doc_id": "article_032_anthropic-and-wall-street-giants-join-forces-to-",
+      "title": "Anthropic and Wall Street Giants Join Forces to Create New A.I. Firm - The New York Times",
+      "source": "Wall Street Giants",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "HOSTS",
+      "chunk_id": "article_033_layering-the-human-into-ai-at-elon-s-ai-summit-e_chunk_01",
+      "doc_id": "article_033_layering-the-human-into-ai-at-elon-s-ai-summit-e",
+      "title": "Layering the human into AI at Elon’s AI Summit - Elon University",
+      "source": "Elon University",
+      "target": "AI Summit",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_033_layering-the-human-into-ai-at-elon-s-ai-summit-e_chunk_01",
+      "doc_id": "article_033_layering-the-human-into-ai-at-elon-s-ai-summit-e",
+      "title": "Layering the human into AI at Elon’s AI Summit - Elon University",
+      "source": "AI Summit",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_034_the-future-of-ai-when-artificial-intelligence-st_chunk_01",
+      "doc_id": "article_034_the-future-of-ai-when-artificial-intelligence-st",
+      "title": "The Future of AI: When Artificial Intelligence Stops Responding… and Starts Deciding - Telefónica",
+      "source": "Telefónica",
+      "target": "The Future of AI: When Artificial Intelligence Stops Responding… and Starts Deciding",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_034_the-future-of-ai-when-artificial-intelligence-st_chunk_01",
+      "doc_id": "article_034_the-future-of-ai-when-artificial-intelligence-st",
+      "title": "The Future of AI: When Artificial Intelligence Stops Responding… and Starts Deciding - Telefónica",
+      "source": "The Future of AI: When Artificial Intelligence Stops Responding… and Starts Deciding",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi_chunk_01",
+      "doc_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi",
+      "title": "Will AI Secure Or Shake Swiss Prosperity? – Analysis - Eurasia Review",
+      "source": "Eurasia Review",
+      "target": "Will AI Secure Or Shake Swiss Prosperity? – Analysis",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_048_no-digital-content-is-safe-from-generative-ai-eu_chunk_01",
+      "doc_id": "article_048_no-digital-content-is-safe-from-generative-ai-eu",
+      "title": "No Digital Content Is Safe From Generative AI - Eurasia Review",
+      "source": "Eurasia Review",
+      "target": "2026-05-04T22:35:24+00:00",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_088_new-report-shows-how-ai-gives-cybersecurity-comp_chunk_01",
+      "doc_id": "article_088_new-report-shows-how-ai-gives-cybersecurity-comp",
+      "title": "New Report Shows How AI Gives Cybersecurity Competitive Advantage - Eurasia Review",
+      "source": "Eurasia Review",
+      "target": "New Report",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi_chunk_01",
+      "doc_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi",
+      "title": "Will AI Secure Or Shake Swiss Prosperity? – Analysis - Eurasia Review",
+      "source": "Will AI Secure Or Shake Swiss Prosperity? – Analysis",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSSES",
+      "chunk_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi_chunk_01",
+      "doc_id": "article_035_will-ai-secure-or-shake-swiss-prosperity-analysi",
+      "title": "Will AI Secure Or Shake Swiss Prosperity? – Analysis - Eurasia Review",
+      "source": "Will AI Secure Or Shake Swiss Prosperity? – Analysis",
+      "target": "Swiss prosperity",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_ON",
+      "chunk_id": "article_036_artificial-intelligence-stocks-to-keep-an-eye-on_chunk_01",
+      "doc_id": "article_036_artificial-intelligence-stocks-to-keep-an-eye-on",
+      "title": "Artificial Intelligence Stocks To Keep An Eye On - May 4th - MarketBeat",
+      "source": "MarketBeat",
+      "target": "May 4th",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSSES",
+      "chunk_id": "article_036_artificial-intelligence-stocks-to-keep-an-eye-on_chunk_01",
+      "doc_id": "article_036_artificial-intelligence-stocks-to-keep-an-eye-on",
+      "title": "Artificial Intelligence Stocks To Keep An Eye On - May 4th - MarketBeat",
+      "source": "MarketBeat",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS",
+      "chunk_id": "article_037_the-first-to-build-what-s-next-how-the-initial-g_chunk_01",
+      "doc_id": "article_037_the-first-to-build-what-s-next-how-the-initial-g",
+      "title": "The first to build what’s next: How the initial grads of OHIO’s Artificial Intelligence degree are shaping the future of AI - Ohio University",
+      "source": "Ohio University",
+      "target": "Artificial Intelligence degree",
+      "key": 0
+    },
+    {
+      "relation": "SHAPES",
+      "chunk_id": "article_037_the-first-to-build-what-s-next-how-the-initial-g_chunk_01",
+      "doc_id": "article_037_the-first-to-build-what-s-next-how-the-initial-g",
+      "title": "The first to build what’s next: How the initial grads of OHIO’s Artificial Intelligence degree are shaping the future of AI - Ohio University",
+      "source": "Ohio University",
+      "target": "future of AI",
+      "key": 0
+    },
+    {
+      "relation": "COULD_HOUSE",
+      "chunk_id": "article_040_old-new-jersey-airport-could-house-new-ai-data-c_chunk_01",
+      "doc_id": "article_040_old-new-jersey-airport-could-house-new-ai-data-c",
+      "title": "Old New Jersey Airport Could House New AI Data Center - govtech.com",
+      "source": "Old New Jersey Airport",
+      "target": "AI Data Center",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_040_old-new-jersey-airport-could-house-new-ai-data-c_chunk_01",
+      "doc_id": "article_040_old-new-jersey-airport-could-house-new-ai-data-c",
+      "title": "Old New Jersey Airport Could House New AI Data Center - govtech.com",
+      "source": "AI Data Center",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "MAKES_CORE_OF",
+      "chunk_id": "article_047_china-makes-ai-powered-robots-core-of-national-s_chunk_01",
+      "doc_id": "article_047_china-makes-ai-powered-robots-core-of-national-s",
+      "title": "China Makes AI-powered Robots Core of National Strategy - IFR International Federation of Robotics",
+      "source": "China",
+      "target": "AI-powered Robots",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_047_china-makes-ai-powered-robots-core-of-national-s_chunk_01",
+      "doc_id": "article_047_china-makes-ai-powered-robots-core-of-national-s",
+      "title": "China Makes AI-powered Robots Core of National Strategy - IFR International Federation of Robotics",
+      "source": "China",
+      "target": "IFR International Federation of Robotics",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_092_peer-review-in-the-time-of-artificial-intelligen_chunk_01",
+      "doc_id": "article_092_peer-review-in-the-time-of-artificial-intelligen",
+      "title": "Peer review in the time of artificial intelligence - Nature",
+      "source": "Nature",
+      "target": "Peer review in the time of artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_ON",
+      "chunk_id": "article_100_economic-evaluation-of-artificial-intelligence-f_chunk_01",
+      "doc_id": "article_100_economic-evaluation-of-artificial-intelligence-f",
+      "title": "Economic evaluation of artificial intelligence for cancer detection in the UK breast screening programme - Nature",
+      "source": "Nature",
+      "target": "2026-05-02",
+      "key": 0
+    },
+    {
+      "relation": "IS_ABOUT",
+      "chunk_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn_chunk_01",
+      "doc_id": "article_042_ai-wrote-the-perfect-scam-and-now-fights-it-pymn",
+      "title": "AI Wrote the Perfect Scam and Now Fights It - PYMNTS.com",
+      "source": "AI Wrote the Perfect Scam and Now Fights It",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "ACQUIRES",
+      "chunk_id": "article_043_sap-to-acquire-data-lakehouse-vendor-dremio-cio-_chunk_01",
+      "doc_id": "article_043_sap-to-acquire-data-lakehouse-vendor-dremio-cio-",
+      "title": "SAP to acquire data lakehouse vendor Dremio - cio.com",
+      "source": "SAP",
+      "target": "Dremio",
+      "key": 0
+    },
+    {
+      "relation": "INVOLVED_IN",
+      "chunk_id": "article_043_sap-to-acquire-data-lakehouse-vendor-dremio-cio-_chunk_01",
+      "doc_id": "article_043_sap-to-acquire-data-lakehouse-vendor-dremio-cio-",
+      "title": "SAP to acquire data lakehouse vendor Dremio - cio.com",
+      "source": "SAP",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES",
+      "chunk_id": "article_044_nukes-and-ai-require-1-4-million-gallons-of-wate_chunk_01",
+      "doc_id": "article_044_nukes-and-ai-require-1-4-million-gallons-of-wate",
+      "title": "Nukes and AI require 1.4 million gallons of water a day at New Mexico lab - Source New Mexico",
+      "source": "New Mexico lab",
+      "target": "1.4 million gallons of water a day",
+      "key": 0
+    },
+    {
+      "relation": "INVOLVES",
+      "chunk_id": "article_044_nukes-and-ai-require-1-4-million-gallons-of-wate_chunk_01",
+      "doc_id": "article_044_nukes-and-ai-require-1-4-million-gallons-of-wate",
+      "title": "Nukes and AI require 1.4 million gallons of water a day at New Mexico lab - Source New Mexico",
+      "source": "New Mexico lab",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "CONSIDERS",
+      "chunk_id": "article_045_trump-administration-considers-mandatory-pre-rel_chunk_01",
+      "doc_id": "article_045_trump-administration-considers-mandatory-pre-rel",
+      "title": "Trump administration considers mandatory pre-release vetting of AI models — Anthropic's Mythos cited as catalyst for policy reversal - Tom's Hardware",
+      "source": "Trump administration",
+      "target": "mandatory pre-release vetting of AI models",
+      "key": 0
+    },
+    {
+      "relation": "CITED_AS_CATALYST_FOR",
+      "chunk_id": "article_045_trump-administration-considers-mandatory-pre-rel_chunk_01",
+      "doc_id": "article_045_trump-administration-considers-mandatory-pre-rel",
+      "title": "Trump administration considers mandatory pre-release vetting of AI models — Anthropic's Mythos cited as catalyst for policy reversal - Tom's Hardware",
+      "source": "Mythos",
+      "target": "policy reversal",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_047_china-makes-ai-powered-robots-core-of-national-s_chunk_01",
+      "doc_id": "article_047_china-makes-ai-powered-robots-core-of-national-s",
+      "title": "China Makes AI-powered Robots Core of National Strategy - IFR International Federation of Robotics",
+      "source": "AI-powered Robots",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "ABOUT",
+      "chunk_id": "article_048_no-digital-content-is-safe-from-generative-ai-eu_chunk_01",
+      "doc_id": "article_048_no-digital-content-is-safe-from-generative-ai-eu",
+      "title": "No Digital Content Is Safe From Generative AI - Eurasia Review",
+      "source": "No Digital Content Is Safe From Generative AI",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_049_the-art-of-ai-stealth-how-to-use-a-free-ai-detec_chunk_01",
+      "doc_id": "article_049_the-art-of-ai-stealth-how-to-use-a-free-ai-detec",
+      "title": "The Art of AI Stealth: How to Use a Free AI Detector and Bypasser Like a Pro - Eye On Annapolis",
+      "source": "Eye On Annapolis",
+      "target": "The Art of AI Stealth: How to Use a Free AI Detector and Bypasser Like a Pro",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSSES",
+      "chunk_id": "article_049_the-art-of-ai-stealth-how-to-use-a-free-ai-detec_chunk_01",
+      "doc_id": "article_049_the-art-of-ai-stealth-how-to-use-a-free-ai-detec",
+      "title": "The Art of AI Stealth: How to Use a Free AI Detector and Bypasser Like a Pro - Eye On Annapolis",
+      "source": "The Art of AI Stealth: How to Use a Free AI Detector and Bypasser Like a Pro",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "ADDING",
+      "chunk_id": "article_050_ct-adding-artificial-intelligence-regulations-he_chunk_01",
+      "doc_id": "article_050_ct-adding-artificial-intelligence-regulations-he",
+      "title": "CT adding artificial intelligence regulations. Here’s what they mean for parents, workers, companies - Hartford Courant",
+      "source": "CT",
+      "target": "artificial intelligence regulations",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_050_ct-adding-artificial-intelligence-regulations-he_chunk_01",
+      "doc_id": "article_050_ct-adding-artificial-intelligence-regulations-he",
+      "title": "CT adding artificial intelligence regulations. Here’s what they mean for parents, workers, companies - Hartford Courant",
+      "source": "Hartford Courant",
+      "target": "CT adding artificial intelligence regulations",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "chunk_id": "article_051_new-bill-would-narrow-scope-of-colorado-s-landma_chunk_01",
+      "doc_id": "article_051_new-bill-would-narrow-scope-of-colorado-s-landma",
+      "title": "New bill would narrow scope of Colorado’s landmark 2024 AI law - Colorado Newsline",
+      "source": "2024 AI law",
+      "target": "Colorado",
+      "key": 0
+    },
+    {
+      "relation": "NARROWS_SCOPE_OF",
+      "chunk_id": "article_051_new-bill-would-narrow-scope-of-colorado-s-landma_chunk_01",
+      "doc_id": "article_051_new-bill-would-narrow-scope-of-colorado-s-landma",
+      "title": "New bill would narrow scope of Colorado’s landmark 2024 AI law - Colorado Newsline",
+      "source": "bill",
+      "target": "2024 AI law",
+      "key": 0
+    },
+    {
+      "relation": "ATTEMPTED_TO_REDUCE",
+      "chunk_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t_chunk_01",
+      "doc_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t",
+      "title": "Inside Opal’s attempt to reduce AI’s ‘alignment tax’ for marketers - Marketing Dive",
+      "source": "Opal",
+      "target": "AI ALIGNMENT TAX",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONED_IN",
+      "chunk_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t_chunk_01",
+      "doc_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t",
+      "title": "Inside Opal’s attempt to reduce AI’s ‘alignment tax’ for marketers - Marketing Dive",
+      "source": "Opal",
+      "target": "Marketing Dive",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_ON",
+      "chunk_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t_chunk_01",
+      "doc_id": "article_052_inside-opal-s-attempt-to-reduce-ai-s-alignment-t",
+      "title": "Inside Opal’s attempt to reduce AI’s ‘alignment tax’ for marketers - Marketing Dive",
+      "source": "Marketing Dive",
+      "target": "2026-05-04",
+      "key": 0
+    },
+    {
+      "relation": "DISRUPTS",
+      "chunk_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo_chunk_01",
+      "doc_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo",
+      "title": "AI Infrastructure Is Disrupting Energy Demand Forecasts - Energy Intelligence",
+      "source": "AI Infrastructure",
+      "target": "Energy Demand Forecasts",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo_chunk_01",
+      "doc_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo",
+      "title": "AI Infrastructure Is Disrupting Energy Demand Forecasts - Energy Intelligence",
+      "source": "AI Infrastructure",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo_chunk_01",
+      "doc_id": "article_053_ai-infrastructure-is-disrupting-energy-demand-fo",
+      "title": "AI Infrastructure Is Disrupting Energy Demand Forecasts - Energy Intelligence",
+      "source": "Energy Intelligence",
+      "target": "2026-05-04T20:34:59+00:00",
+      "key": 0
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "chunk_id": "article_054_current-earnings-strength-being-driven-by-capita_chunk_01",
+      "doc_id": "article_054_current-earnings-strength-being-driven-by-capita",
+      "title": "Current Earnings Strength Being Driven By Capital Investment In Artificial Intelligence - The Wealth Advisor",
+      "source": "Current Earnings Strength",
+      "target": "Capital Investment In Artificial Intelligence",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_BY",
+      "chunk_id": "article_054_current-earnings-strength-being-driven-by-capita_chunk_01",
+      "doc_id": "article_054_current-earnings-strength-being-driven-by-capita",
+      "title": "Current Earnings Strength Being Driven By Capital Investment In Artificial Intelligence - The Wealth Advisor",
+      "source": "Capital Investment In Artificial Intelligence",
+      "target": "The Wealth Advisor",
+      "key": 0
+    },
+    {
+      "relation": "SUPPORTS",
+      "chunk_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai_chunk_01",
+      "doc_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai",
+      "title": "IBM Db2 Genius Hub now supports Google Vertex AI and Intel Gaudi for AI inferencing - IBM",
+      "source": "IBM Db2 Genius Hub",
+      "target": "Google Vertex AI",
+      "key": 0
+    },
+    {
+      "relation": "SUPPORTS",
+      "chunk_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai_chunk_01",
+      "doc_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai",
+      "title": "IBM Db2 Genius Hub now supports Google Vertex AI and Intel Gaudi for AI inferencing - IBM",
+      "source": "IBM Db2 Genius Hub",
+      "target": "Intel Gaudi",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai_chunk_01",
+      "doc_id": "article_055_ibm-db2-genius-hub-now-supports-google-vertex-ai",
+      "title": "IBM Db2 Genius Hub now supports Google Vertex AI and Intel Gaudi for AI inferencing - IBM",
+      "source": "IBM Db2 Genius Hub",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "TRUSTED_ON",
+      "chunk_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi_chunk_01",
+      "doc_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi",
+      "title": "Db2 Genius Hub: Trusted on prem AI inferencing with Intel Gaudi 3 - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "Intel Gaudi 3",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi_chunk_01",
+      "doc_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi",
+      "title": "Db2 Genius Hub: Trusted on prem AI inferencing with Intel Gaudi 3 - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "IBM",
+      "key": 0
+    },
+    {
+      "relation": "DEVELOPER",
+      "chunk_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c_chunk_01",
+      "doc_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c",
+      "title": "Db2 Genius Hub adds next generation autonomous capabilities - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "IBM",
+      "key": 1
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi_chunk_01",
+      "doc_id": "article_056_db2-genius-hub-trusted-on-prem-ai-inferencing-wi",
+      "title": "Db2 Genius Hub: Trusted on prem AI inferencing with Intel Gaudi 3 - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c_chunk_01",
+      "doc_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c",
+      "title": "Db2 Genius Hub adds next generation autonomous capabilities - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "artificial intelligence",
+      "key": 1
+    },
+    {
+      "relation": "ADDS_CAPABILITIES",
+      "chunk_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c_chunk_01",
+      "doc_id": "article_082_db2-genius-hub-adds-next-generation-autonomous-c",
+      "title": "Db2 Genius Hub adds next generation autonomous capabilities - IBM",
+      "source": "Db2 Genius Hub",
+      "target": "next generation autonomous capabilities",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_057_artificial-intelligence-has-one-chance-to-get-ac_chunk_01",
+      "doc_id": "article_057_artificial-intelligence-has-one-chance-to-get-ac",
+      "title": "Artificial Intelligence Has One Chance To Get Accessibility Right - Forbes",
+      "source": "Forbes",
+      "target": "2026-05-04T02:16:33+00:00",
+      "key": 0
+    },
+    {
+      "relation": "AWARDED_BY",
+      "chunk_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu_chunk_01",
+      "doc_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu",
+      "title": "Apply Now: $150,000 Artificial Intelligence for Humanity Prize - ICTworks",
+      "source": "Artificial Intelligence for Humanity Prize",
+      "target": "ICTworks",
+      "key": 0
+    },
+    {
+      "relation": "CONCERNS",
+      "chunk_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu_chunk_01",
+      "doc_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu",
+      "title": "Apply Now: $150,000 Artificial Intelligence for Humanity Prize - ICTworks",
+      "source": "Artificial Intelligence for Humanity Prize",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "HAS_VALUE",
+      "chunk_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu_chunk_01",
+      "doc_id": "article_058_apply-now-150-000-artificial-intelligence-for-hu",
+      "title": "Apply Now: $150,000 Artificial Intelligence for Humanity Prize - ICTworks",
+      "source": "Artificial Intelligence for Humanity Prize",
+      "target": "$150,000",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_EARNINGS",
+      "chunk_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-_chunk_01",
+      "doc_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-",
+      "title": "Palantir Reports Earnings After the Bell. Here's How this High-Flying Artificial Intelligence (AI) Stock Can Impress the Market - The Motley Fool",
+      "source": "Palantir",
+      "target": "After the Bell",
+      "key": 0
+    },
+    {
+      "relation": "MENTIONED_IN",
+      "chunk_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-_chunk_01",
+      "doc_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-",
+      "title": "Palantir Reports Earnings After the Bell. Here's How this High-Flying Artificial Intelligence (AI) Stock Can Impress the Market - The Motley Fool",
+      "source": "Palantir",
+      "target": "The Motley Fool",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-_chunk_01",
+      "doc_id": "article_074_palantir-reports-earnings-after-the-bell-here-s-",
+      "title": "Palantir Reports Earnings After the Bell. Here's How this High-Flying Artificial Intelligence (AI) Stock Can Impress the Market - The Motley Fool",
+      "source": "Palantir",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSS",
+      "chunk_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal_chunk_01",
+      "doc_id": "article_059_ai-stocks-winners-shift-as-google-leads-with-pal",
+      "title": "AI Stocks: Winners Shift As Google Leads With Palantir, Arista, CoreWeave Earnings On Deck - Investor's Business Daily",
+      "source": "AI Stocks",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "HELP_ORGANIZATIONS_MODERNIZE_WITH",
+      "chunk_id": "article_060_ibm-and-oracle-expand-partnership-to-help-organi_chunk_01",
+      "doc_id": "article_060_ibm-and-oracle-expand-partnership-to-help-organi",
+      "title": "IBM and Oracle Expand Partnership to Help Organizations Modernize with AI and Cloud - IBM Newsroom",
+      "source": "IBM and Oracle",
+      "target": "artificial intelligence and Cloud",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_061_ai-becoming-part-of-the-race-for-formula-one-and_chunk_01",
+      "doc_id": "article_061_ai-becoming-part-of-the-race-for-formula-one-and",
+      "title": "AI becoming part of the race for Formula One and its teams - The Japan Times",
+      "source": "The Japan Times",
+      "target": "AI becoming part of the race for Formula One and its teams",
+      "key": 0
+    },
+    {
+      "relation": "COMMENTED_ON",
+      "chunk_id": "article_062_italy-s-second-richest-man-makes-a-disturbing-co_chunk_01",
+      "doc_id": "article_062_italy-s-second-richest-man-makes-a-disturbing-co",
+      "title": "Italy’s second-richest man makes a disturbing comment about artificial intelligence and companies that, almost without saying so, are training their own replacements - ECOticias.com",
+      "source": "Italy’s second-richest man",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "REFERRED_TO",
+      "chunk_id": "article_062_italy-s-second-richest-man-makes-a-disturbing-co_chunk_01",
+      "doc_id": "article_062_italy-s-second-richest-man-makes-a-disturbing-co",
+      "title": "Italy’s second-richest man makes a disturbing comment about artificial intelligence and companies that, almost without saying so, are training their own replacements - ECOticias.com",
+      "source": "Italy’s second-richest man",
+      "target": "ECOticias.com",
+      "key": 0
+    },
+    {
+      "relation": "IS_REPORTED_BY",
+      "chunk_id": "article_063_artificial-intelligence-ai-in-f1-from-design-to-_chunk_01",
+      "doc_id": "article_063_artificial-intelligence-ai-in-f1-from-design-to-",
+      "title": "Artificial Intelligence (AI) in F1 – From, Design to Pit-Wall Strategy to Fan Experience - AutoRacing1.com",
+      "source": "F1",
+      "target": "AutoRacing1.com",
+      "key": 0
+    },
+    {
+      "relation": "TRANSFORMING",
+      "chunk_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i_chunk_01",
+      "doc_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i",
+      "title": "Introducing IBM Cyber Fraud: Transforming Fraud Investigation with AI - IBM",
+      "source": "IBM Cyber Fraud",
+      "target": "Fraud Investigation",
+      "key": 0
+    },
+    {
+      "relation": "DEVELOPER",
+      "chunk_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i_chunk_01",
+      "doc_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i",
+      "title": "Introducing IBM Cyber Fraud: Transforming Fraud Investigation with AI - IBM",
+      "source": "IBM Cyber Fraud",
+      "target": "IBM",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i_chunk_01",
+      "doc_id": "article_064_introducing-ibm-cyber-fraud-transforming-fraud-i",
+      "title": "Introducing IBM Cyber Fraud: Transforming Fraud Investigation with AI - IBM",
+      "source": "IBM Cyber Fraud",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_065_the-artificial-intelligence-ai-sell-off-just-cre_chunk_01",
+      "doc_id": "article_065_the-artificial-intelligence-ai-sell-off-just-cre",
+      "title": "The Artificial Intelligence (AI) Sell-Off Just Created the Cheapest Entry Point for This Stock Since It Went Public - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "target": "2026-05-04T19:54:47+00:00",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_065_the-artificial-intelligence-ai-sell-off-just-cre_chunk_01",
+      "doc_id": "article_065_the-artificial-intelligence-ai-sell-off-just-cre",
+      "title": "The Artificial Intelligence (AI) Sell-Off Just Created the Cheapest Entry Point for This Stock Since It Went Public - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "FALLS_UNDER",
+      "chunk_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-_chunk_01",
+      "doc_id": "article_066_anthropic-launches-enterprise-ai-firm-with-wall-",
+      "title": "Anthropic Launches Enterprise AI Firm With Wall Street Giants - PYMNTS.com",
+      "source": "Enterprise AI Firm",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_067_ai-can-write-a-song-it-can-t-build-a-career-fast_chunk_01",
+      "doc_id": "article_067_ai-can-write-a-song-it-can-t-build-a-career-fast",
+      "title": "AI Can Write a Song. It Can’t Build a Career. - Fast Company",
+      "source": "Fast Company",
+      "target": "2026-05-04T18:18:46+00:00",
+      "key": 0
+    },
+    {
+      "relation": "ACCELERATES",
+      "chunk_id": "article_068_pacific-operator-training-day-accelerating-ai-in_chunk_01",
+      "doc_id": "article_068_pacific-operator-training-day-accelerating-ai-in",
+      "title": "Pacific Operator Training Day: Accelerating AI in the Indo-Pacific - pacaf.af.mil",
+      "source": "Pacific Operator Training Day",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_068_pacific-operator-training-day-accelerating-ai-in_chunk_01",
+      "doc_id": "article_068_pacific-operator-training-day-accelerating-ai-in",
+      "title": "Pacific Operator Training Day: Accelerating AI in the Indo-Pacific - pacaf.af.mil",
+      "source": "Pacific Operator Training Day",
+      "target": "pacaf.af.mil",
+      "key": 0
+    },
+    {
+      "relation": "READY_INFRASTRUCTURE_FOR",
+      "chunk_id": "article_069_payment-networks-ready-infrastructure-for-agenti_chunk_01",
+      "doc_id": "article_069_payment-networks-ready-infrastructure-for-agenti",
+      "title": "Payment Networks Ready Infrastructure for Agentic Commerce at Scale - PYMNTS.com",
+      "source": "Payment Networks",
+      "target": "agentic commerce",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_069_payment-networks-ready-infrastructure-for-agenti_chunk_01",
+      "doc_id": "article_069_payment-networks-ready-infrastructure-for-agenti",
+      "title": "Payment Networks Ready Infrastructure for Agentic Commerce at Scale - PYMNTS.com",
+      "source": "Payment Networks",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "MERGING",
+      "chunk_id": "article_070_how-the-us-is-merging-artificial-intelligence-an_chunk_01",
+      "doc_id": "article_070_how-the-us-is-merging-artificial-intelligence-an",
+      "title": "How the US is merging artificial intelligence and warfare - DW.com",
+      "source": "US",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "MERGING",
+      "chunk_id": "article_070_how-the-us-is-merging-artificial-intelligence-an_chunk_01",
+      "doc_id": "article_070_how-the-us-is-merging-artificial-intelligence-an",
+      "title": "How the US is merging artificial intelligence and warfare - DW.com",
+      "source": "US",
+      "target": "warfare",
+      "key": 0
+    },
+    {
+      "relation": "DELIVERS",
+      "chunk_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr_chunk_01",
+      "doc_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr",
+      "title": "IBM Consulting delivers industry’s first enterprise-scale agentic AI platform natively integrated with AWS - IBM",
+      "source": "IBM Consulting",
+      "target": "enterprise-scale agentic AI platform",
+      "key": 0
+    },
+    {
+      "relation": "INTEGRATED_WITH",
+      "chunk_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr_chunk_01",
+      "doc_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr",
+      "title": "IBM Consulting delivers industry’s first enterprise-scale agentic AI platform natively integrated with AWS - IBM",
+      "source": "enterprise-scale agentic AI platform",
+      "target": "AWS",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr_chunk_01",
+      "doc_id": "article_071_ibm-consulting-delivers-industry-s-first-enterpr",
+      "title": "IBM Consulting delivers industry’s first enterprise-scale agentic AI platform natively integrated with AWS - IBM",
+      "source": "enterprise-scale agentic AI platform",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "COLLABORATES_WITH",
+      "chunk_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi_chunk_01",
+      "doc_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi",
+      "title": "FIS and Anthropic Collaborate to Enable Agent-First Banks - PYMNTS.com",
+      "source": "FIS",
+      "target": "Anthropic",
+      "key": 0
+    },
+    {
+      "relation": "ENABLES",
+      "chunk_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi_chunk_01",
+      "doc_id": "article_072_fis-and-anthropic-collaborate-to-enable-agent-fi",
+      "title": "FIS and Anthropic Collaborate to Enable Agent-First Banks - PYMNTS.com",
+      "source": "FIS",
+      "target": "Agent-First Banks",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u_chunk_01",
+      "doc_id": "article_073_microsoft-now-has-more-than-20m-paying-copilot-u",
+      "title": "Microsoft now has more than 20M paying Copilot users - Computerworld",
+      "source": "Copilot",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "BEARISH_ON",
+      "chunk_id": "article_075_tech-capitol-hill-bearish-on-ai-framework-punchb_chunk_01",
+      "doc_id": "article_075_tech-capitol-hill-bearish-on-ai-framework-punchb",
+      "title": "Tech: Capitol Hill bearish on AI framework - Punchbowl News",
+      "source": "Capitol Hill",
+      "target": "artificial intelligence framework",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_075_tech-capitol-hill-bearish-on-ai-framework-punchb_chunk_01",
+      "doc_id": "article_075_tech-capitol-hill-bearish-on-ai-framework-punchb",
+      "title": "Tech: Capitol Hill bearish on AI framework - Punchbowl News",
+      "source": "Punchbowl News",
+      "target": "2026-05-04",
+      "key": 0
+    },
+    {
+      "relation": "HAVE",
+      "chunk_id": "article_076_ai-s-hottest-private-companies-have-booming-cryp_chunk_01",
+      "doc_id": "article_076_ai-s-hottest-private-companies-have-booming-cryp",
+      "title": "AI’s hottest private companies have booming crypto shadow market - The Japan Times",
+      "source": "AI’s hottest private companies",
+      "target": "crypto shadow market",
+      "key": 0
+    },
+    {
+      "relation": "REPORTED_BY",
+      "chunk_id": "article_076_ai-s-hottest-private-companies-have-booming-cryp_chunk_01",
+      "doc_id": "article_076_ai-s-hottest-private-companies-have-booming-cryp",
+      "title": "AI’s hottest private companies have booming crypto shadow market - The Japan Times",
+      "source": "crypto shadow market",
+      "target": "The Japan Times",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_077_how-artificial-intelligence-is-transforming-the-_chunk_01",
+      "doc_id": "article_077_how-artificial-intelligence-is-transforming-the-",
+      "title": "How Artificial Intelligence Is Transforming the Fresh Produce Supply Chain - The Packer",
+      "source": "The Packer",
+      "target": "How Artificial Intelligence Is Transforming the Fresh Produce Supply Chain",
+      "key": 0
+    },
+    {
+      "relation": "ACQUIRES",
+      "chunk_id": "article_078_cisco-grabs-astrix-to-secure-ai-agents-network-w_chunk_01",
+      "doc_id": "article_078_cisco-grabs-astrix-to-secure-ai-agents-network-w",
+      "title": "Cisco grabs Astrix to secure AI agents - Network World",
+      "source": "Cisco",
+      "target": "Astrix",
+      "key": 0
+    },
+    {
+      "relation": "SECURES",
+      "chunk_id": "article_078_cisco-grabs-astrix-to-secure-ai-agents-network-w_chunk_01",
+      "doc_id": "article_078_cisco-grabs-astrix-to-secure-ai-agents-network-w",
+      "title": "Cisco grabs Astrix to secure AI agents - Network World",
+      "source": "Astrix",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_INSIGHTS_INTO",
+      "chunk_id": "article_079_panel-offers-students-insights-into-importance-o_chunk_01",
+      "doc_id": "article_079_panel-offers-students-insights-into-importance-o",
+      "title": "Panel offers students insights into importance of AI skills for future career opportunities - WCBU Peoria",
+      "source": "WCBU Peoria",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "WORKSHOPS",
+      "chunk_id": "article_080_consultant-helps-anniston-ala-teachers-workshop-_chunk_01",
+      "doc_id": "article_080_consultant-helps-anniston-ala-teachers-workshop-",
+      "title": "Consultant Helps Anniston, Ala., Teachers Workshop AI - govtech.com",
+      "source": "Anniston, Ala.",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "HELPS",
+      "chunk_id": "article_080_consultant-helps-anniston-ala-teachers-workshop-_chunk_01",
+      "doc_id": "article_080_consultant-helps-anniston-ala-teachers-workshop-",
+      "title": "Consultant Helps Anniston, Ala., Teachers Workshop AI - govtech.com",
+      "source": "Consultant",
+      "target": "Anniston, Ala.",
+      "key": 0
+    },
+    {
+      "relation": "STATES",
+      "chunk_id": "article_081_ai-is-more-efficient-is-not-enough-reason-to-lay_chunk_01",
+      "doc_id": "article_081_ai-is-more-efficient-is-not-enough-reason-to-lay",
+      "title": "‘AI is more efficient’ is not enough reason to lay off staff, says Chinese court - cio.com",
+      "source": "Chinese court",
+      "target": "AI is more efficient is not enough reason to lay off staff",
+      "key": 0
+    },
+    {
+      "relation": "IS_CONNECTED_TO",
+      "chunk_id": "article_081_ai-is-more-efficient-is-not-enough-reason-to-lay_chunk_01",
+      "doc_id": "article_081_ai-is-more-efficient-is-not-enough-reason-to-lay",
+      "title": "‘AI is more efficient’ is not enough reason to lay off staff, says Chinese court - cio.com",
+      "source": "AI is more efficient",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "STARTS_USING",
+      "chunk_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no_chunk_01",
+      "doc_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no",
+      "title": "Anoka County to start using AI dispatcher for non-emergency calls starting Memorial Day weekend - CBS News",
+      "source": "Anoka County",
+      "target": "AI dispatcher",
+      "key": 0
+    },
+    {
+      "relation": "HANDLES",
+      "chunk_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no_chunk_01",
+      "doc_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no",
+      "title": "Anoka County to start using AI dispatcher for non-emergency calls starting Memorial Day weekend - CBS News",
+      "source": "AI dispatcher",
+      "target": "non-emergency calls",
+      "key": 0
+    },
+    {
+      "relation": "START_DATE",
+      "chunk_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no_chunk_01",
+      "doc_id": "article_083_anoka-county-to-start-using-ai-dispatcher-for-no",
+      "title": "Anoka County to start using AI dispatcher for non-emergency calls starting Memorial Day weekend - CBS News",
+      "source": "AI dispatcher",
+      "target": "Memorial Day weekend",
+      "key": 0
+    },
+    {
+      "relation": "EXPANDS_FEATURES_FOR",
+      "chunk_id": "article_084_introducing-dataset-q-a-expanding-natural-langua_chunk_01",
+      "doc_id": "article_084_introducing-dataset-q-a-expanding-natural-langua",
+      "title": "Introducing Dataset Q&A: Expanding natural language querying for structured datasets in Amazon Quick - Amazon Web Services",
+      "source": "Dataset Q&A",
+      "target": "Amazon Web Services",
+      "key": 0
+    },
+    {
+      "relation": "RELATES_TO",
+      "chunk_id": "article_084_introducing-dataset-q-a-expanding-natural-langua_chunk_01",
+      "doc_id": "article_084_introducing-dataset-q-a-expanding-natural-langua",
+      "title": "Introducing Dataset Q&A: Expanding natural language querying for structured datasets in Amazon Quick - Amazon Web Services",
+      "source": "Dataset Q&A",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PRESENT_AT",
+      "chunk_id": "article_085_aitx-to-present-at-the-ld-micro-invitational-xvi_chunk_01",
+      "doc_id": "article_085_aitx-to-present-at-the-ld-micro-invitational-xvi",
+      "title": "AITX to Present at the LD Micro Invitational XVI - GlobeNewswire",
+      "source": "AITX",
+      "target": "LD Micro Invitational XVI",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_085_aitx-to-present-at-the-ld-micro-invitational-xvi_chunk_01",
+      "doc_id": "article_085_aitx-to-present-at-the-ld-micro-invitational-xvi",
+      "title": "AITX to Present at the LD Micro Invitational XVI - GlobeNewswire",
+      "source": "AITX",
+      "target": "GlobeNewswire",
+      "key": 0
+    },
+    {
+      "relation": "REV_UP",
+      "chunk_id": "article_086_anthropic-openai-team-with-private-equity-to-rev_chunk_01",
+      "doc_id": "article_086_anthropic-openai-team-with-private-equity-to-rev",
+      "title": "Anthropic, OpenAI Team with Private Equity to Rev Up AI Adoption - The Daily Upside",
+      "source": "Anthropic, OpenAI",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "TRYING_TO_SIMULATE",
+      "chunk_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t_chunk_01",
+      "doc_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t",
+      "title": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level - Futurism",
+      "source": "Zuckerberg",
+      "target": "Human Biology at the Cellular Level",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t_chunk_01",
+      "doc_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t",
+      "title": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level - Futurism",
+      "source": "Futurism",
+      "target": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t_chunk_01",
+      "doc_id": "article_087_zuckerberg-trying-to-simulate-human-biology-at-t",
+      "title": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level - Futurism",
+      "source": "Zuckerberg Trying to Simulate Human Biology at the Cellular Level",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_089_ibm-study-ceos-are-reshaping-c-suite-roles-for-t_chunk_01",
+      "doc_id": "article_089_ibm-study-ceos-are-reshaping-c-suite-roles-for-t",
+      "title": "IBM Study: CEOs are Reshaping C-suite Roles for the AI Era - IBM Newsroom",
+      "source": "Study",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_091_the-era-of-ai-malaise-mit-technology-review_chunk_01",
+      "doc_id": "article_091_the-era-of-ai-malaise-mit-technology-review",
+      "title": "The era of AI malaise - MIT Technology Review",
+      "source": "MIT Technology Review",
+      "target": "2026-04-21T07:00:00+00:00",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_091_the-era-of-ai-malaise-mit-technology-review_chunk_01",
+      "doc_id": "article_091_the-era-of-ai-malaise-mit-technology-review",
+      "title": "The era of AI malaise - MIT Technology Review",
+      "source": "MIT Technology Review",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSSES",
+      "chunk_id": "article_092_peer-review-in-the-time-of-artificial-intelligen_chunk_01",
+      "doc_id": "article_092_peer-review-in-the-time-of-artificial-intelligen",
+      "title": "Peer review in the time of artificial intelligence - Nature",
+      "source": "Peer review in the time of artificial intelligence",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "STATEMENT_ON",
+      "chunk_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde_chunk_01",
+      "doc_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde",
+      "title": "Andy Jassy says Amazon investors will be rewarded by all its AI spending - CNBC",
+      "source": "Andy Jassy",
+      "target": "Amazon investors will be rewarded by all its AI spending",
+      "key": 0
+    },
+    {
+      "relation": "WORKS_FOR",
+      "chunk_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde_chunk_01",
+      "doc_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde",
+      "title": "Andy Jassy says Amazon investors will be rewarded by all its AI spending - CNBC",
+      "source": "Andy Jassy",
+      "target": "Amazon",
+      "key": 0
+    },
+    {
+      "relation": "INVESTS_IN",
+      "chunk_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde_chunk_01",
+      "doc_id": "article_093_andy-jassy-says-amazon-investors-will-be-rewarde",
+      "title": "Andy Jassy says Amazon investors will be rewarded by all its AI spending - CNBC",
+      "source": "Amazon",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "POWERED_BY",
+      "chunk_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s_chunk_01",
+      "doc_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s",
+      "title": "HUMAIN ONE, Powered by AWS, Will Be the Industry's First Enterprise-Grade Operating System for Building, Deploying, and Governing Autonomous AI Agents at Scale - PR Newswire",
+      "source": "HUMAIN ONE",
+      "target": "AWS",
+      "key": 0
+    },
+    {
+      "relation": "CATEGORY",
+      "chunk_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s_chunk_01",
+      "doc_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s",
+      "title": "HUMAIN ONE, Powered by AWS, Will Be the Industry's First Enterprise-Grade Operating System for Building, Deploying, and Governing Autonomous AI Agents at Scale - PR Newswire",
+      "source": "HUMAIN ONE",
+      "target": "enterprise-grade operating system",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s_chunk_01",
+      "doc_id": "article_094_humain-one-powered-by-aws-will-be-the-industry-s",
+      "title": "HUMAIN ONE, Powered by AWS, Will Be the Industry's First Enterprise-Grade Operating System for Building, Deploying, and Governing Autonomous AI Agents at Scale - PR Newswire",
+      "source": "HUMAIN ONE",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_095_measuring-ai-enabled-success-3-kpis-cios-should-_chunk_01",
+      "doc_id": "article_095_measuring-ai-enabled-success-3-kpis-cios-should-",
+      "title": "Measuring AI-enabled success: 3 KPIs CIOs should track - cio.com",
+      "source": "cio.com",
+      "target": "2026-05-04T14:12:29+00:00",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_TOPIC",
+      "chunk_id": "article_095_measuring-ai-enabled-success-3-kpis-cios-should-_chunk_01",
+      "doc_id": "article_095_measuring-ai-enabled-success-3-kpis-cios-should-",
+      "title": "Measuring AI-enabled success: 3 KPIs CIOs should track - cio.com",
+      "source": "cio.com",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "DISCUSSING",
+      "chunk_id": "article_096_ai-data-center-power-surge-shifting-trends-towar_chunk_01",
+      "doc_id": "article_096_ai-data-center-power-surge-shifting-trends-towar",
+      "title": "AI Data Center Power Surge: Shifting Trends Toward Natural Gas - The American Action Forum",
+      "source": "AI Data Center Power Surge",
+      "target": "natural gas",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_BY",
+      "chunk_id": "article_096_ai-data-center-power-surge-shifting-trends-towar_chunk_01",
+      "doc_id": "article_096_ai-data-center-power-surge-shifting-trends-towar",
+      "title": "AI Data Center Power Surge: Shifting Trends Toward Natural Gas - The American Action Forum",
+      "source": "AI Data Center Power Surge",
+      "target": "The American Action Forum",
+      "key": 0
+    },
+    {
+      "relation": "RELATED_TO",
+      "chunk_id": "article_096_ai-data-center-power-surge-shifting-trends-towar_chunk_01",
+      "doc_id": "article_096_ai-data-center-power-surge-shifting-trends-towar",
+      "title": "AI Data Center Power Surge: Shifting Trends Toward Natural Gas - The American Action Forum",
+      "source": "AI Data Center Power Surge",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_098_improving-ai-agents-through-better-evaluations-i_chunk_01",
+      "doc_id": "article_098_improving-ai-agents-through-better-evaluations-i",
+      "title": "Improving AI agents through better evaluations - InfoWorld",
+      "source": "InfoWorld",
+      "target": "Improving AI agents through better evaluations",
+      "key": 0
+    },
+    {
+      "relation": "COVERS",
+      "chunk_id": "article_098_improving-ai-agents-through-better-evaluations-i_chunk_01",
+      "doc_id": "article_098_improving-ai-agents-through-better-evaluations-i",
+      "title": "Improving AI agents through better evaluations - InfoWorld",
+      "source": "Improving AI agents through better evaluations",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED",
+      "chunk_id": "article_099_opinion-a-safe-future-in-the-age-of-artificial-i_chunk_01",
+      "doc_id": "article_099_opinion-a-safe-future-in-the-age-of-artificial-i",
+      "title": "OPINION - A safe future in the age of artificial intelligence - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "target": "artificial intelligence",
+      "key": 0
+    },
+    {
+      "relation": "PUBLISHED_IN",
+      "chunk_id": "article_100_economic-evaluation-of-artificial-intelligence-f_chunk_01",
+      "doc_id": "article_100_economic-evaluation-of-artificial-intelligence-f",
+      "title": "Economic evaluation of artificial intelligence for cancer detection in the UK breast screening programme - Nature",
+      "source": "UK breast screening programme",
+      "target": "Nature",
+      "key": 0
+    }
+  ]
+}

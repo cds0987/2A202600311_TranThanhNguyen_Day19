@@ -1,0 +1,12 @@
+{
+  "flat_accuracy": 0.5,
+  "graph_accuracy": 0.4,
+  "flat_mean_score": 0.495,
+  "graph_mean_score": 0.55,
+  "flat_source_recall": 0.8416666666666667,
+  "graph_source_recall": 0.8916666666666667,
+  "flat_faithfulness": 0.95,
+  "graph_faithfulness": 1.0,
+  "flat_coverage": 0.6,
+  "graph_coverage": 0.9
+}
